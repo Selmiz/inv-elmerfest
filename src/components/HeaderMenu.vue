@@ -1,35 +1,41 @@
 <template>
   <header class="fixed top-0 left-0 w-full z-[1000] bg-[#A3044C]/80 backdrop-blur-md shadow-[0_4px_20px_rgba(0,0,0,0.15)]">
-    <nav class="relative max-w-[1200px] mx-auto flex justify-end">
-      <!-- Mobile Title & Hamburger -->
-      <div class="flex lg:hidden w-full justify-end items-center gap-2 pr-2">
-        <span class="text-white font-[Montserrat,sans-serif] font-semibold tracking-[1px] text-[0.8rem] uppercase">Secciones</span>
-        <button class="bg-transparent border-none cursor-pointer p-[1.2rem] z-[1001]" @click="toggleMenu" aria-label="Abrir Menú">
-          <span class="block w-[25px] h-[3px] my-[5px] mx-auto transition-all duration-300 ease-in-out bg-white" :class="{ 'translate-y-[8px] rotate-45': isMenuOpen }"></span>
-          <span class="block w-[25px] h-[3px] my-[5px] mx-auto transition-all duration-300 ease-in-out bg-white" :class="{ 'opacity-0': isMenuOpen }"></span>
-          <span class="block w-[25px] h-[3px] my-[5px] mx-auto transition-all duration-300 ease-in-out bg-white" :class="{ '-translate-y-[8px] -rotate-45': isMenuOpen }"></span>
-        </button>
-      </div>
+    <nav class="relative max-w-[1200px] mx-auto flex justify-between items-center px-4">
+      <!-- Music Player at the left corner -->
+      <MusicPlayer />
 
-      <!-- Menu List -->
-      <ul class="flex flex-col lg:flex-row list-none px-0 lg:px-4 m-0 items-start lg:items-center absolute lg:relative top-full left-0 w-full lg:w-auto bg-[#C6185C]/90 lg:bg-transparent overflow-hidden lg:overflow-visible transition-[max-height] duration-500 ease-out shadow-[0_10px_15px_rgba(0,0,0,0.1)] lg:shadow-none" :class="isMenuOpen ? 'max-h-[600px]' : 'max-h-0 lg:max-h-full'">
-        <li v-for="item in menuItems" :key="item.name" class="m-0 w-full lg:w-auto border-t border-white/10 lg:border-none">
-          <a :href="item.href" class="flex items-center gap-2 p-[1rem_2rem] lg:p-[1.2rem_1rem] text-white no-underline font-[Montserrat,sans-serif] text-[0.95rem] lg:text-[0.85rem] font-semibold tracking-[1px] transition-all duration-300 hover:bg-white/15 hover:text-white" @click="scrollToSection($event, item.href)">
-            <svg class="w-[1.1rem] h-[1.1rem] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-              <path :d="item.icon" />
-              <path v-if="item.iconExtra" :d="item.iconExtra" />
-              <circle v-if="item.iconCircle" :cx="item.iconCircle.cx" :cy="item.iconCircle.cy" :r="item.iconCircle.r" />
-            </svg>
-            <span>{{ item.name }}</span>
-          </a>
-        </li>
-      </ul>
+      <div class="flex items-center">
+        <!-- Mobile Title & Hamburger -->
+        <div class="flex lg:hidden w-full justify-end items-center gap-2 pr-2">
+          <span class="text-white font-[Montserrat,sans-serif] font-semibold tracking-[1px] text-[0.8rem] uppercase">Secciones</span>
+          <button class="bg-transparent border-none cursor-pointer p-[1.2rem] z-[1001]" @click="toggleMenu" aria-label="Abrir Menú">
+            <span class="block w-[25px] h-[3px] my-[5px] mx-auto transition-all duration-300 ease-in-out bg-white" :class="{ 'translate-y-[8px] rotate-45': isMenuOpen }"></span>
+            <span class="block w-[25px] h-[3px] my-[5px] mx-auto transition-all duration-300 ease-in-out bg-white" :class="{ 'opacity-0': isMenuOpen }"></span>
+            <span class="block w-[25px] h-[3px] my-[5px] mx-auto transition-all duration-300 ease-in-out bg-white" :class="{ '-translate-y-[8px] -rotate-45': isMenuOpen }"></span>
+          </button>
+        </div>
+
+        <!-- Menu List -->
+        <ul class="flex flex-col lg:flex-row list-none px-0 lg:px-4 m-0 items-start lg:items-center absolute lg:relative top-full left-0 w-full lg:w-auto bg-[#C6185C]/90 lg:bg-transparent overflow-hidden lg:overflow-visible transition-[max-height] duration-500 ease-out shadow-[0_10px_15px_rgba(0,0,0,0.1)] lg:shadow-none" :class="isMenuOpen ? 'max-h-[600px]' : 'max-h-0 lg:max-h-full'">
+          <li v-for="item in menuItems" :key="item.name" class="m-0 w-full lg:w-auto border-t border-white/10 lg:border-none">
+            <a :href="item.href" class="flex items-center gap-2 p-[1rem_2rem] lg:p-[1.2rem_1rem] text-white no-underline font-[Montserrat,sans-serif] text-[0.95rem] lg:text-[0.85rem] font-semibold tracking-[1px] transition-all duration-300 hover:bg-white/15 hover:text-white" @click="scrollToSection($event, item.href)">
+              <svg class="w-[1.1rem] h-[1.1rem] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                <path :d="item.icon" />
+                <path v-if="item.iconExtra" :d="item.iconExtra" />
+                <circle v-if="item.iconCircle" :cx="item.iconCircle.cx" :cy="item.iconCircle.cy" :r="item.iconCircle.r" />
+              </svg>
+              <span>{{ item.name }}</span>
+            </a>
+          </li>
+        </ul>
+      </div>
     </nav>
   </header>
 </template>
 
 <script setup>
 import { ref } from 'vue';
+import MusicPlayer from './MusicPlayer.vue';
 
 const isMenuOpen = ref(false);
 
