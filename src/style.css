@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-color: #FCFBF9;
+    --bg-color-secondary: #F0F7F4;
+    --text-main: #2A3B35;
+    --text-muted: #597368;
+    --accent-gold: #F28C81;
+    --accent-gold-dark: #D96C61;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    @apply antialiased leading-relaxed font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--text-main);
+    @apply font-serif font-normal mb-4;
+  }
+
+  p {
+    color: var(--text-muted);
+    @apply mb-4;
+  }
+
+  a {
+    color: var(--accent-gold);
+    @apply transition-all duration-300 ease-in-out no-underline;
+  }
+
+  a:hover {
+    color: var(--accent-gold-dark);
+  }
+}
+
+@layer utilities {
+  .text-accent {
+    font-family: 'Great Vibes', cursive;
+    color: var(--accent-gold);
+    @apply text-4xl md:text-5xl font-normal leading-tight;
+  }
+
+  .fade-in {
+    animation: fadeIn 1s ease-out forwards;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-block px-8 py-3 text-sm uppercase tracking-widest text-white bg-[#F28C81] border border-[#F28C81] rounded cursor-pointer transition-all duration-300;
+  }
+  .btn:hover {
+    @apply bg-transparent text-[#D96C61] border-[#D96C61];
+  }
+  .subtitulo {
+    @apply font-['Quicksand',sans-serif];
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
