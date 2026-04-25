@@ -9,11 +9,12 @@
         <h1 class="font-parisienne md:font-mea font-normal nov text-[#1E1A4D] text-[3rem] md:text-[3.3rem] md:pb-3 m-0 leading-[0.8] md:translate-y-[30px] drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)]">Miky   Jimmy Nava Avalos</h1>
         <p class="font-heading text-[1rem] md:text-[1.3rem] text-text-main border-y border-y-accent-gold inline-block py-1 px-4 md:px-6 md:translate-y-[30px] tracking-[2px] mt-2  md:translate-y-[10px]">17 de Julio de 2026</p>
       </div>
-      
-      <div class="absolute -bottom-[15vh] left-1/2 -translate-x-1/2 text-text-muted text-[0.8rem] uppercase tracking-[2px] flex flex-col items-center gap-2">
-        <span>Desliza hacia abajo</span>
-        <div class="animate-bounce text-[1.2rem]">↓</div>
-      </div>
+    </div>
+
+    <!-- Scroll Indicator (Moved outside the card to be at the section bottom) -->
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/60 text-[0.8rem] uppercase tracking-[2px] flex flex-col items-center gap-2 z-20">
+      <span>Desliza hacia abajo</span>
+      <div class="animate-bounce text-[1.2rem]">↓</div>
     </div>
   </section>
 </template>

@@ -1,7 +1,5 @@
 <template>
   <section id="padres" class="relative bg-[url('/fotos/fondo/padres2.png')] md:bg-[url('/fotos/fondo/padres.png')] bg-cover bg-center bg-no-repeat text-center py-24 px-8 overflow-hidden aspect-[1536/2752] md:aspect-[2752/1536] flex items-center justify-center">
-    <!-- Overlay for legibility -->
-    <div class="absolute inset-0 bg-black/20"></div>
     
     <div class="relative z-10 max-w-[900px] mx-auto fade-in">
       <div class="bg-white/80 backdrop-blur-md rounded-[30px] p-10 md:p-16 shadow-[0_20px_50px_rgba(0,0,0,0.1)]">
