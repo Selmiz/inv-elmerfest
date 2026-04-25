@@ -40,6 +40,16 @@
         </div>
       </div>
     </div>
+
+    <!-- Mobile Footer -->
+    <footer class="md:hidden absolute bottom-0 left-0 w-full bg-[#162456] text-[#FEF9C2] py-2 flex justify-center items-center text-[0.6rem] font-['Michroma',sans-serif] z-20 tracking-wider">
+      <p>
+        Elaborado por 
+        <a href="https://innovanego.com/" target="_blank" class="font-bold text-[#1447E6] hover:text-[#21BCFF] transition-colors duration-300 ml-1">
+          INNOVANEGO
+        </a>
+      </p>
+    </footer>
   </section>
 </template>
 

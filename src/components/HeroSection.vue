@@ -4,9 +4,9 @@
 
       <h3 class="font-cinzel font-semibold text-[1.3rem] md:text-[1.8rem] text-[#2e6f40] mb-1 md:translate-y-[30px] tracking-[3px]">Nuestra Boda</h3>
       <div class="translate-y-[7px] ">
-        <h1 class="font-parisienne md:font-mea font-normal nov text-[#990303] text-[3rem] md:text-[3.3rem] m-0 leading-[0.8] md:translate-y-[30px] drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)]"> Anabel Valdez Morales</h1>
-        <h1 class="font-parisienne md:font-mea font-normal nov text-[#990303] text-[1.5rem] md:text-[2rem] my-1 leading-none md:translate-y-[30px] drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)]">Y</h1>
-        <h1 class="font-parisienne md:font-mea font-normal nov text-[#990303] text-[3rem] md:text-[3.3rem] md:pb-3 m-0 leading-[0.8] md:translate-y-[30px] drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)]">Miky   Jimmy Nava Avalos</h1>
+        <h1 class="font-parisienne md:font-mea font-normal nov text-[#1E1A4D] text-[3rem] md:text-[3.3rem] m-0 leading-[0.8] md:translate-y-[30px] drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)]"> Anabel Valdez Morales</h1>
+        <h1 class="font-parisienne md:font-mea font-normal nov text-[#1E1A4D] text-[1.5rem] md:text-[2rem] my-1 leading-none md:translate-y-[30px] drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)]">Y</h1>
+        <h1 class="font-parisienne md:font-mea font-normal nov text-[#1E1A4D] text-[3rem] md:text-[3.3rem] md:pb-3 m-0 leading-[0.8] md:translate-y-[30px] drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)]">Miky   Jimmy Nava Avalos</h1>
         <p class="font-heading text-[1rem] md:text-[1.3rem] text-text-main border-y border-y-accent-gold inline-block py-1 px-4 md:px-6 md:translate-y-[30px] tracking-[2px] mt-2  md:translate-y-[10px]">17 de Julio de 2026</p>
       </div>
       

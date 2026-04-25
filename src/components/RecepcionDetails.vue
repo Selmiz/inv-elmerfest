@@ -1,15 +1,15 @@
 <template>
-  <section class="py-12 px-6 md:py-[6rem] md:px-[2rem] bg-[url('/fotos/recepcion2.png')] md:bg-[url('/fotos/recepcion.png')] bg-cover bg-center bg-no-repeat text-center md:min-h-screen flex items-center justify-center relative" id="recepcion">
+  <section class="py-12 px-6 md:py-[6rem] md:px-[2rem] bg-[url('/fotos/recepcion2.png')] md:bg-[url('/fotos/recepcion.png')] bg-cover bg-center bg-fixed bg-no-repeat text-center md:min-h-screen flex items-center justify-center relative" id="recepcion">
     <div class="max-w-[1000px] w-full mx-auto">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-[3rem] mt-8">
         <!-- Recepción -->
         <div class="bg-white/80 p-2 md:p-[3rem_2rem] rounded-[30px] shadow-[0_10px_40px_rgba(0,0,0,0.1)] border-t-[2px] border-t-accent-gold transition-transform duration-300 fade-in flex flex-col justify-center h-full" id="recepcion-info">
-          <h2 class="font-accent text-[#034F3B] text-[3rem] mb-1 drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)]">Recepción</h2>
+          <h2 class="font-accent text-[#1E1A4D] text-[3rem] mb-1 drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)]">Recepción</h2>
           <div class="flex items-center justify-center gap-2">
             <div class="text-[1.7rem] copas leading-none">🥂</div>
             <p class="font-['Rum_Raisin',sans-serif] text-[2rem] text-[#A3044C] drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)]">15:00 hrs</p>
           </div>
-          <p class="font-['Fleur_De_Leah',cursive] salon text-[3rem] md:text-[3.5rem] text-[#024A70] mb-2 drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] leading-none mb-1">Quinta Casa <br> del Árbol</p>
+          <p class="font-['Fleur_De_Leah',cursive] salon text-[3rem] md:text-[3.5rem] text-[#0D542B] mb-2 drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] leading-none mb-1">Quinta Casa <br> del Árbol</p>
           <p class="dir font-['Paprika',serif] text-[0.9rem] text-[#1E1A4D] mb-2">Álvaro Obregón 48, Coyol Ivec, 91780, Veracruz, Ver.</p>
         </div>
 

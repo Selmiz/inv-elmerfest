@@ -1,5 +1,5 @@
 <template>
-  <section class="py-12 px-6 md:py-[6rem] md:px-[2rem] bg-[url('/fotos/parroquia2.png')] md:bg-[url('/fotos/parroquia.png')] bg-cover bg-center bg-no-repeat text-center md:min-h-screen flex items-center justify-center relative" id="ceremonia">
+  <section class="py-12 px-6 md:py-[6rem] md:px-[2rem] bg-[url('/fotos/parroquia2.png')] md:bg-[url('/fotos/parroquia.png')] bg-cover bg-center bg-fixed bg-no-repeat text-center md:min-h-screen flex items-center justify-center relative" id="ceremonia">
     <div class="max-w-[1000px] w-full mx-auto">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-[3rem] mt-8">
         <!-- Ceremonia -->

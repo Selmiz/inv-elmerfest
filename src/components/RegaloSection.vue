@@ -4,18 +4,17 @@
     <div class="absolute inset-0 bg-[url('/fotos/fondo/regalo2.png')] md:bg-[url('/fotos/fondo/regalo.png')] bg-cover bg-center bg-no-repeat"></div>
     
     <div class="relative z-10 max-w-[800px] mx-auto fade-in">
-      <div class="bg-transparent backdrop-blur-md rounded-[30px] p-5 md:p-8">
-         <div class="flex-1 p-6 border border-accent-gold/20 rounded-2xl bg-white/90">
+      <div class="bg-transparent backdrop-blur-md rounded-[30px] p-2 md:p-8">
+        <div class="flex-1 p-6 border mb-2 border-accent-gold/20 rounded-2xl bg-white/80">
           <h2 class="font-accent text-[#034F3B] text-[2.3rem] md:text-[3rem] mb-6 leading-none">Regalos</h2>
-           <p class="font-['Basic',sans-serif] subtit text-[#372AAC] text-[1.1rem] md:text-[1.3rem] leading-relaxed mb-6">
+           <p class="font-['Basic',sans-serif] subtit text-[#372AAC] text-[1.1rem] md:text-[1.3rem] leading-relaxed mb-2 text-justify">
             Tu compañía en este día tan especial es lo más importante para nosotros. Pero si deseas tener un detalle con nosotros, una aportación para nuestra luna de miel será muy apreciada.
           </p>
         </div>
-        <div class="mb-10">
-          
-          <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+        <div class="mb-8">       
+          <div class="flex flex-col md:flex-row gap-3 md:gap-6 justify-center items-stretch">
             <!-- Opción 1: Dinero en efectivo -->
-            <div class="flex-1 p-6 border border-accent-gold/20 rounded-2xl bg-white/90">
+            <div class="flex-1 urna p-6 md:p-8 border border-accent-gold/20 rounded-2xl bg-white/90 flex flex-col justify-center">
               <h3 class="font-['Cinzel',serif] text-[#A3044C] text-[1.2rem] mb-3">Urna en sobres</h3>
               <p class="font-['Montserrat',sans-serif] text-[1rem] text-[#1E1A4D] leading-tight">
                 En recepción tendremos una urna para que puedan depositar sus sobres.
@@ -23,7 +22,7 @@
             </div>
 
             <!-- Opción 2: Transferencia -->
-            <div class="flex-1 p-6 border border-accent-gold/20 rounded-2xl bg-white/90 relative">
+            <div class="flex-1 trans p-6 md:p-8 border border-accent-gold/20 rounded-2xl bg-white/90 relative flex flex-col justify-center">
               <h3 class="font-['Cinzel',serif] text-[#A3044C] text-[1.2rem] mb-3">Transferencia</h3>
               <div class="font-['Montserrat',sans-serif] text-[1rem] text-[#1E1A4D] leading-tight space-y-2">
                 <div class="flex items-center justify-between group">
@@ -45,15 +44,17 @@
               
               <!-- Feedback Notification -->
               <transition name="fade">
-                <div v-if="copyStatus" class="absolute -top-12 left-1/2 -translate-x-1/2 bg-[#372AAC] text-white text-[0.8rem] px-4 py-2 rounded-full shadow-lg z-20 whitespace-nowrap">
+                <div v-if="copyStatus" class="absolute -top-10 left-1/2 -translate-x-1/2 bg-[#372AAC] text-white text-[0.8rem] px-4 py-2 rounded-full shadow-lg z-20 whitespace-nowrap">
                   {{ copyStatus }} copiado
                 </div>
               </transition>
             </div>
           </div>
+          <div class="flex-1 p-2 border border-accent-gold/20 rounded-2xl bg-white/90">
+            <p class="font-accent text-[#E61876] text-[1.8rem] leading-0.5 md:text-[2.5rem]">¡Gracias por ser parte de nuestra historia!</p>
+          </div>
         </div>
-
-        <p class="font-accent text-[#E61876] text-[2rem] md:text-[2.5rem] mt-6">¡Gracias por ser parte de nuestra historia!</p>
+        
       </div>
     </div>
   </section>
@@ -66,7 +67,23 @@ const copyStatus = ref('');
 
 const copyToClipboard = async (text, label) => {
   try {
-    await navigator.clipboard.writeText(text);
+    // Attempt standard modern way
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+    } else {
+      // Fallback for non-secure contexts or older mobile browsers
+      const textArea = document.createElement("textarea");
+      textArea.value = text;
+      textArea.style.position = "fixed";
+      textArea.style.left = "-9999px";
+      textArea.style.top = "0";
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textArea);
+    }
+    
     copyStatus.value = label;
     setTimeout(() => {
       copyStatus.value = '';

@@ -11,6 +11,7 @@
     <RegaloSection id="regalo" class="snap-start" />
     <HotelesRec class="snap-start" />
     <RSVPForm id="asistencia" class="snap-start" />
+    <MainFooter />
   </div>
 </template>
 
@@ -26,4 +27,5 @@ import RecepcionDetails from './components/RecepcionDetails.vue'
 import RegaloSection from './components/RegaloSection.vue'
 import HotelesRec from './components/HotelesRec.vue'
 import RSVPForm from './components/RSVPForm.vue'
+import MainFooter from './components/MainFooter.vue'
 </script>
