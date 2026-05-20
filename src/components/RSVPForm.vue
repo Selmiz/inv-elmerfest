@@ -3,7 +3,7 @@
     <div class="relative z-10 w-full max-w-[600px] fade-in">
       <div class="bg-white/80 backdrop-blur-md p-12 max-[600px]:px-6 max-[600px]:py-8 rounded-[30px] shadow-[0_20px_40px_rgba(0,0,0,0.3)] text-center border border-white/20">
         <h2 class="font-accent text-[#034F3B] text-[2.3rem] md:text-[3rem] mb-2">Confirmar Asistencia</h2>
-        <p class="mb-8 subtitulo text-[#510424] drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] text-[1rem] md:text-[1.2rem]">Esperamos que nos puedas acompañar en este momento tan especial. Ayúdanos a confirmar antes del 01 de Junio de 2026 para que el día de nuestra boda todo salga perfecto.</p>
+        <p class="mb-8 subtitulo text-[#510424] drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] text-[1rem] md:text-[1.2rem]">Esperamos que nos puedas acompañar a nuestra <b>Celebración el día 30 de Diciembre de 2026</b> y hagamos un día tan especial. Ayúdanos a confirmar antes del 01 de Junio de 2026 para que el día de nuestra boda todo salga perfecto.</p>
         
         <form @submit.prevent="submitForm">
           <div class="mb-6 text-left">
