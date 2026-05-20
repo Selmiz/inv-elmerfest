@@ -7,8 +7,9 @@
           <h2 class="font-accent text-[#1E1A4D] text-[3rem] mb-1 drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)]">Recepción</h2>
           <div class="flex items-center justify-center gap-2">
             <div class="text-[1.7rem] copas leading-none">🥂</div>
-            <p class="font-['Rum_Raisin',sans-serif] text-[2rem] text-[#A3044C] drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)]">15:00 hrs</p>
           </div>
+          <p class="font-['Rum_Raisin',sans-serif] text-[2rem] text-[#A3044C] drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] mb-1">30 de Diciembre 2026</p>
+          <p class="font-['Grenze',serif] text-[2rem] md:text-[2.5rem] text-[#A3044C] mb-2 drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] leading-none mb-1">15:00 hrs</p><br>
           <p class="font-['Fleur_De_Leah',cursive] salon text-[3rem] md:text-[3.5rem] text-[#0D542B] mb-2 drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] leading-none mb-1">Quinta Casa <br> del Árbol</p>
           <p class="dir font-['Paprika',serif] text-[0.9rem] text-[#1E1A4D] mb-2">Álvaro Obregón 48, Coyol Ivec, 91780, Veracruz, Ver.</p>
         </div>
