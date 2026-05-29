@@ -1,7 +1,7 @@
 <template>
-  <section id="agradecimiento" ref="sectionRef" class="relative bg-[url('/fotos/fondo/agradecimiento-mv.png')] md:bg-[url('/fotos/fondo/agradecimiento.png')] bg-fixed bg-cover bg-center text-center py-12 px-4 sm:px-6 md:px-8 overflow-hidden min-h-[100dvh] flex items-center justify-center">
+  <section id="agradecimiento" ref="sectionRef" class="relative bg-[url('/fotos/mari-grad.jpg')] bg-fixed bg-cover bg-center text-center py-12 px-4 sm:px-6 md:px-8 overflow-hidden min-h-[100dvh] flex items-center justify-center">
     <!-- Overlay para mejorar legibilidad si es necesario -->
-    <div class="absolute inset-0 bg-black/0"></div>
+    <div class="absolute inset-0 bg-black/50"></div>
     
     <div class="relative z-10 max-w-[650px] w-full mx-auto fade-in">  
       <!-- Tarjeta de Texto Centrada -->

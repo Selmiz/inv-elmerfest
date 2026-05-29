@@ -1,5 +1,5 @@
 <template>
-  <header class="fixed top-0 left-0 w-full z-[1000] bg-[#344C3D]/95 backdrop-blur-md shadow-[0_4px_20px_rgba(0,0,0,0.15)]">
+  <header class="fixed top-0 left-0 w-full z-[1000] bg-[#344C3D]/95 backdrop-blur-sm shadow-[0_4px_20px_rgba(0,0,0,0.15)]">
     <nav class="relative max-w-[1200px] mx-auto flex justify-between items-center pl-4 pr-2 py-2 lg:px-4">
       <!-- Mobile Title & Hamburger (Left side on mobile, hidden on desktop) -->
       <div class="flex lg:hidden items-center gap-1 order-1">
@@ -12,9 +12,9 @@
 
       <!-- Menu List (Dropdown on mobile, Left side on desktop) -->
       <div class="order-2 lg:order-2 flex items-center -mr-2 lg:mr-0">
-        <ul class="flex flex-col lg:flex-row list-none px-0 lg:px-4 m-0 items-start lg:items-center absolute lg:relative top-full left-0 w-full lg:w-auto bg-[#344C3D]/90 lg:bg-transparent overflow-hidden lg:overflow-visible transition-[max-height] duration-500 ease-out shadow-[0_10px_15px_rgba(0,0,0,0.1)] lg:shadow-none" :class="isMenuOpen ? 'max-h-[600px]' : 'max-h-0 lg:max-h-full'">
+        <ul class="flex flex-col lg:flex-row list-none px-0 lg:px-4 m-0 items-start lg:items-center absolute lg:relative top-full left-0 w-full lg:w-auto bg-[#344C3D]/95 lg:bg-transparent overflow-hidden lg:overflow-visible transition-[max-height] duration-500 ease-out shadow-[0_10px_15px_rgba(0,0,0,0.1)] lg:shadow-none" :class="isMenuOpen ? 'max-h-[600px]' : 'max-h-0 lg:max-h-full'">
           <li v-for="item in menuItems" :key="item.name" class="m-0 w-full lg:w-auto border-t border-white/10 lg:border-none">
-            <a :href="item.href" class="flex items-center gap-2 p-[1rem_2rem] lg:p-[1.2rem_1rem] text-white no-underline font-[Montserrat,sans-serif] text-[0.95rem] lg:text-[0.85rem] font-semibold tracking-[1px] transition-all duration-300 hover:bg-white/15 hover:text-white" @click="scrollToSection($event, item.href)">
+            <a :href="item.href" class="flex items-center gap-2 p-[1rem_2rem] lg:p-[1.2rem_1rem] text-white no-underline font-[Montserrat,sans-serif] text-[0.95rem] lg:text-[0.85rem] tracking-[1px] transition-all duration-300 hover:bg-white/15 hover:text-white" @click="scrollToSection($event, item.href)">
               <svg class="w-[1.1rem] h-[1.1rem] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
                 <path :d="item.icon" />
                 <path v-if="item.iconExtra" :d="item.iconExtra" />
@@ -46,7 +46,7 @@ const toggleMenu = () => {
 
 const menuItems = [
   { name: 'Inicio', href: '#inicio', icon: 'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z', iconExtra: 'M9 22V12h6v10' },
-  { name: 'Contador', href: '#contador', icon: 'M20.83 4.68a6.01 6.01 0 0 0-8.48 0L12 5.05l-.35-.37a6.01 6.01 0 0 0-8.48 8.48L12 21.05l8.83-8.89a6.01 6.01 0 0 0 0-8.48z' },
+  { name: 'Contador', href: '#contador', icon: 'M12 6v6l4 2', iconCircle: { cx: '12', cy: '12', r: '10' } },
   { name: 'Agradecimiento', href: '#agradecimiento', icon: 'M20.83 4.68a6.01 6.01 0 0 0-8.48 0L12 5.05l-.35-.37a6.01 6.01 0 0 0-8.48 8.48L12 21.05l8.83-8.89a6.01 6.01 0 0 0 0-8.48z' },
   { name: 'Familiares', href: '#padres', icon: 'M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2', iconCircle: { cx: '9', cy: '7', r: '4' }, iconExtra: 'M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75' },
   { name: 'Festejo', href: '#recepcion', icon: 'M18 6L12 12L6 6M12 12V20M8 22H16' },

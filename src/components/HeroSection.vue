@@ -1,6 +1,7 @@
 <template>
-  <section id="inicio" class="relative min-h-[100vh] md:h-[100vh] flex items-center justify-center bg-cover bg-center bg-[url('/fotos/fondo/inicio-mv.png')] md:bg-[url('/fotos/fondo/inicio.png')] bg-scroll py-20 md:py-0">
-    
+  <section id="inicio" class="relative min-h-[100vh] md:h-[100vh] flex items-center justify-center bg-cover bg-fixed bg-center bg-[url('/fotos/marissa.jpg')] backdrop-blur-2xl py-20 md:py-0 w-full">
+   <div class="absolute inset-0 bg-black/50"></div>
+
     <!-- Container for both cards -->
     <div class="relative z-10 flex flex-col md:flex-row items-center justify-center gap-8 w-[95vw] max-w-[1100px] px-4 md:translate-y-[200px] lg:translate-y-[240px] fade-in">
       
@@ -60,7 +61,7 @@
       </div>
 
     </div>
-
+    
     <!-- Scroll Indicator -->
     <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/60 text-[0.8rem] uppercase tracking-[2px] flex flex-col items-center gap-2 z-20">
       <span>Desliza hacia abajo</span>

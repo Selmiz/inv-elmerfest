@@ -1,10 +1,10 @@
 <template>
-  <section ref="sectionRef" class="py-5 px-8 bg-[url('/fotos/fondo/contador-mv.png')] md:bg-[url('/fotos/fondo/contador.png')] bg-cover bg-center bg-no-repeat text-center relative min-h-screen md:min-h-[50vh] flex items-center justify-center w-full">
-     <div class="absolute inset-0 bg-[#CEFAFE]/20 backdrop-blur-none"></div>
+  <section ref="sectionRef" class="py-5 px-8 bg-[url('/fotos/fondo/agradecimiento-mv.png')] md:bg-[url('/fotos/fondo/agradecimiento.png')] bg-cover bg-center bg-no-repeat text-center relative min-h-screen md:min-h-[50vh] flex items-center justify-center w-full">
+     <div class="absolute inset-0 bg-[#CEFAFE]/70 backdrop-blur-none"></div>
     <div class="max-w-[800px] w-full mx-auto fade-in">
       
       <!-- Staggered Letter Entrance Animation for Title -->
-      <h2 class="font-sniglet subtitulo text-[#052F4A] text-[2.2rem] sm:text-[3.5rem] mb-6 drop-shadow-[0_2px_4px_rgba(0,0,0,0.1)] leading-tight flex flex-wrap justify-center">
+      <h2 class="font-sniglet subtitulo text-[#344C3D] text-[2.2rem] sm:text-[3.5rem] mb-6 drop-shadow-[0_2px_4px_rgba(0,0,0,0.1)] leading-tight flex flex-wrap justify-center">
         <span 
           v-for="(word, wIndex) in titleWords" 
           :key="wIndex" 

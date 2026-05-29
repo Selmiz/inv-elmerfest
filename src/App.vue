@@ -2,7 +2,7 @@
   <HeaderMenu />
   <div class="main-scroll-container h-screen mt-0 overflow-y-auto scroll-smooth snap-y snap-mandatory md:snap-none scroll-pt-16 md:scroll-pt-20">
     <HeroSection id="inicio" class="snap-start" />
-    <CountdownTimer class="snap-start" />
+    <CountdownTimer id="contador" class="snap-start" />
     <OurStory id="historia" class="snap-start" />
     <ParentsSection class="snap-start" />
     <Padrinos id="familiares" class="snap-start" />
@@ -19,7 +19,7 @@
       <div v-if="showSplash" class="fixed inset-0 z-[9999] flex items-center justify-center bg-[#0d173d] overflow-hidden">
         <!-- Background texture (Responsive for mobile & desktop) -->
         <div class="absolute inset-0 bg-[url('/fotos/fondo/portada-mv.png')] md:bg-[url('/fotos/fondo/portada.png')] bg-cover bg-center "></div>
-        <div class="absolute inset-0 bg-[#1F7A55]/50 backdrop-blur-none"></div>
+        <div class="absolute inset-0 bg-black/60 backdrop-blur-none"></div>
         
         <!-- Envelope Wrapper -->
         <div class="envelope-wrapper select-none z-[10000]">
@@ -28,7 +28,7 @@
             <div class="envelope-back"></div>
             
             <!-- Invitation Card (inside the envelope, slides up) -->
-            <div class="invitation-card bg-white text-[#012C22]">
+            <div class="invitation-card bg-white">
               <!-- Graduation Cap Icon -->
               <div class="mb-4 flex justify-center scale-95">
                 <svg class="w-12 h-12 text-[#6b0c2a] opacity-90 drop-shadow-sm animate-pulse" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -38,10 +38,10 @@
                   <circle cx="50" cy="36" r="2" fill="currentColor" />
                 </svg>
               </div>
-              <h2 class="font-['Gelasio',serif] text-[#6b0c2a] text-[10px] md:text-xs tracking-[2.5px] md:tracking-[3px] uppercase mb-2 opacity-90 text-center font-semibold">
+              <h2 class="font-['Gelasio',serif] text-[#1E1A4D] text-[10px] md:text-xs tracking-[2.5px] md:tracking-[3px] uppercase mb-2 opacity-90 text-center font-semibold">
                 Están Invitados a Celebrar
               </h2>
-              <h1 class="font-['Imperial_Script',cursive] text-4xl md:text-6xl text-[#1E1A4D] mb-2 md:mb-3 drop-shadow-sm text-center">
+              <h1 class="font-['Imperial_Script',cursive] text-4xl md:text-6xl text-[#344C3D] mb-2 md:mb-3 drop-shadow-sm text-center">
                 Mi Graduación
               </h1>
               
@@ -217,7 +217,7 @@ provide('audioState', {
   background: #ffffff;
   border-radius: 10px;
   padding: 12px 16px; /* Extra breathing room for text on small viewports */
-  border: 1px solid #dfc776; /* Gold borders */
+  border: 1px solid #344C3D; /* Gold borders */
   box-shadow: 0 4px 10px rgba(0,0,0,0.15);
   transition: transform 2.2s cubic-bezier(0.25, 1, 0.5, 1), opacity 1.8s ease;
   transition-delay: 1.2s;
@@ -246,7 +246,7 @@ provide('audioState', {
 .pocket-front {
   position: absolute;
   inset: 0;
-  background:#1F7A55;
+  background:#344c3d;
   clip-path: polygon(0 45%, 50% 65%, 100% 45%, 100% 100%, 0 100%);
   border-radius: 0 0 12px 12px;
   z-index: 3;
@@ -257,7 +257,7 @@ provide('audioState', {
 .pocket-left {
   position: absolute;
   inset: 0;
-  background: #2D9966;
+  background: #738a6e;
   clip-path: polygon(0 0, 50% 50%, 0 100%);
   border-radius: 12px 0 0 12px;
   z-index: 3;
@@ -267,7 +267,7 @@ provide('audioState', {
 .pocket-right {
   position: absolute;
   inset: 0;
-  background: #37BC7D;
+  background: #8ea58c;
   clip-path: polygon(100% 0, 50% 50%, 100% 100%);
   border-radius: 0 12px 12px 0;
   z-index: 3;
