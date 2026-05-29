@@ -18,7 +18,13 @@ export default {
         'italic': ['Italianno', 'cursive'],
         'monsieur': ['Monsieur La Doulaise', 'cursive'],
         'heading': ['Playfair Display', 'serif'],
-        'accent': ['Great Vibes', 'cursive']
+        'playfair': ['Playfair Display', 'serif'],
+        'accent': ['Great Vibes', 'cursive'],
+        'lobster': ['Lobster', 'cursive'],
+        'sniglet': ['Sniglet', 'sans-serif'],
+        'sarpanch': ['Sarpanch', 'sans-serif'],
+        'charm': ['Charm', 'cursive'],
+        'montecarlo': ['Monte Carlo', 'cursive']
       },
       colors: {
         'accent-gold': '#F28C81',
