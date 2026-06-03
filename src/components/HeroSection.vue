@@ -6,14 +6,17 @@
     <div class="relative z-10 flex flex-col md:flex-row items-center justify-center gap-8 w-[95vw] max-w-[1100px] px-4 md:translate-y-[200px] lg:translate-y-[240px] fade-in">
       
       <!-- Card 1: Information Card -->
-      <div class="relative tarj px-6 py-8 md:px-8 md:py-10 w-full max-w-[360px] md:max-w-[480px] bg-[#FADBD8]/80 backdrop-blur-md rounded-[40px] shadow-[0_15px_35px_rgba(0,0,0,0.15)] flex flex-col justify-center text-center transition-all duration-500 hover:scale-[1.02] border border-white/20">
-        <h3 class="font-['Montserrat',sans-serif] uppercase text-[1.1rem] md:text-[1.3rem] text-[#720324] mb-3 tracking-[3px]">
+      <div class="relative tarj px-6 py-8 md:px-8 md:py-10 w-full max-w-[360px] md:max-w-[480px] bg-[#BFCFBB]/80 backdrop-blur-md rounded-[40px] shadow-[0_15px_35px_rgba(0,0,0,0.15)] flex flex-col justify-center text-center transition-all duration-500 hover:scale-[1.02] border border-white/20">
+        <h3 
+          class="font-['Montserrat',sans-serif] uppercase text-[1.1rem] md:text-[1.3rem] text-white mb-3 tracking-[3px] transition-all duration-[1200ms] ease-out transform"
+          :class="animateText ? 'translate-y-0 opacity-100' : '-translate-y-8 opacity-0'"
+        >
           Mi Graduación
         </h3>
         
         <div class="space-y-4">
           <!-- Centered Name with Non-Breaking Words & Letter Stagger Animation -->
-          <h1 class="font-parisienne nombre font-normal text-center text-[#1E1A4D] text-[3rem] md:text-[4rem] m-0 leading-[1.1] drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)] flex flex-wrap justify-center" style="font-family: 'Parisienne', cursive;">
+          <h1 class="font-parisienne nombre font-normal text-center text-[#192E03] text-[3rem] md:text-[4rem] m-0 leading-[1.1] drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)] flex flex-wrap justify-center" style="font-family: 'Parisienne', cursive;">
             <span 
               v-for="(word, wIndex) in nameWords" 
               :key="wIndex" 
@@ -38,7 +41,7 @@
           </div>
           
           <!-- Centered Career with Non-Breaking Words & Letter Stagger Animation -->
-          <h3 class="font-lobster carr font-normal text-[#1E1A4D] text-[1.8rem] md:text-[2.2rem] my-2 leading-none drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)] flex flex-wrap justify-center">
+          <h3 class="font-lobster carr font-normal text-[#344C3D] text-[1.8rem] md:text-[2.2rem] my-2 leading-none drop-shadow-[0_2px_2px_rgba(0,0,0,0.1)] flex flex-wrap justify-center">
             <span 
               v-for="(word, wIndex) in carrWords" 
               :key="wIndex" 
@@ -54,7 +57,7 @@
             </span>
           </h3>
           
-          <p class="font-heading text-[1.3rem] md:text-[2rem] text-[#17202A] border-y border-y-accent-gold inline-block py-1.5 px-4 tracking-[2px] mt-2">
+          <p class="font-heading generacion text-[1.3rem] md:text-[2rem] text-[#4D0218] border-y border-y-accent-black inline-block py-1.5 px-4 tracking-[2px] mt-2">
             Generación 2021-2026
           </p>
         </div>
@@ -102,4 +105,23 @@ watch(showSplash, (val) => {
     animateText.value = true;
   }
 }, { immediate: true });
+
 </script>
+
+<style scoped>
+.generacion {
+  font-size: 1.4rem; /* slightly larger */
+  animation: pulse-slow 6s infinite ease-in-out;
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.5;
+    text-shadow: 0 0 0px rgba(77, 2, 24, 0);
+  }
+  50% {
+    opacity: 1;
+    text-shadow: 0 0 10px rgba(77, 2, 24, 0.3);
+  }
+}
+</style>

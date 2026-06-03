@@ -22,13 +22,15 @@ export default {
         'accent': ['Great Vibes', 'cursive'],
         'lobster': ['Lobster', 'cursive'],
         'sniglet': ['Sniglet', 'sans-serif'],
+        'kiwi-maru': ['Kiwi Maru', 'serif'],
         'sarpanch': ['Sarpanch', 'sans-serif'],
         'charm': ['Charm', 'cursive'],
-        'montecarlo': ['Monte Carlo', 'cursive']
+        'montecarlo': ['MonteCarlo', 'cursive'],
+        'rouge-script': ['Rouge Script', 'cursive']
       },
       colors: {
-        'accent-gold': '#F28C81',
-        'accent-gold-dark': '#D96C61',
+        'accent-gold': '#032E15',
+        'accent-gold-dark': '#032E15',
         'text-main': '#2A3B35',
         'text-muted': '#597368'
       }

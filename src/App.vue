@@ -2,16 +2,15 @@
   <HeaderMenu />
   <div class="main-scroll-container h-screen mt-0 overflow-y-auto scroll-smooth snap-y snap-mandatory md:snap-none scroll-pt-16 md:scroll-pt-20">
     <HeroSection id="inicio" class="snap-start" />
-    <CountdownTimer id="contador" class="snap-start" />
     <OurStory id="historia" class="snap-start" />
     <ParentsSection class="snap-start" />
     <Padrinos id="familiares" class="snap-start" />
     <EventDetails class="snap-start" />
     <RecepcionDetails class="snap-start" />
+    <CountdownTimer id="contador" class="snap-start" />
     <RegaloSection id="regalo" class="snap-start" />
     <HotelesRec class="snap-start" />
-    <RSVPForm id="asistencia" class="snap-start" />
-    <MainFooter />
+    <EsperamosSection class="snap-start" />
     <ScrollToTop />
 
     <!-- Professional Entrance Bridge (100% Reliable Audio Solution) -->
@@ -94,8 +93,7 @@ import OurStory from './components/OurStory.vue'
 import ParentsSection from './components/ParentsSection.vue'
 import RecepcionDetails from './components/RecepcionDetails.vue'
 import RegaloSection from './components/RegaloSection.vue'
-import RSVPForm from './components/RSVPForm.vue'
-import MainFooter from './components/MainFooter.vue'
+import EsperamosSection from './components/EsperamosSection.vue'
 import ScrollToTop from './components/ScrollToTop.vue'
 
 // Audio Management Logic

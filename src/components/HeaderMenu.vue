@@ -46,12 +46,11 @@ const toggleMenu = () => {
 
 const menuItems = [
   { name: 'Inicio', href: '#inicio', icon: 'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z', iconExtra: 'M9 22V12h6v10' },
-  { name: 'Contador', href: '#contador', icon: 'M12 6v6l4 2', iconCircle: { cx: '12', cy: '12', r: '10' } },
   { name: 'Agradecimiento', href: '#agradecimiento', icon: 'M20.83 4.68a6.01 6.01 0 0 0-8.48 0L12 5.05l-.35-.37a6.01 6.01 0 0 0-8.48 8.48L12 21.05l8.83-8.89a6.01 6.01 0 0 0 0-8.48z' },
   { name: 'Familiares', href: '#padres', icon: 'M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2', iconCircle: { cx: '9', cy: '7', r: '4' }, iconExtra: 'M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75' },
   { name: 'Festejo', href: '#recepcion', icon: 'M18 6L12 12L6 6M12 12V20M8 22H16' },
-  { name: 'Regalo', href: '#regalo', icon: 'M20 12V4H4v8M2 12h20M12 22V7M12 7H7.5c-1.38 0-2.5-1.12-2.5-2.5S6.12 2 7.5 2s4.5 5 4.5 5 1-5 4.5-5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5H12' },
-  { name: 'Asistencia', href: '#asistencia', icon: 'M22 11.08V12a10 10 0 1 1-5.93-9.14', iconExtra: 'M22 4L12 14.01l-3-3' }
+  { name: 'Contador', href: '#contador', icon: 'M12 6v6l4 2', iconCircle: { cx: '12', cy: '12', r: '10' } },
+  { name: 'Regalo', href: '#regalo', icon: 'M20 12V4H4v8M2 12h20M12 22V7M12 7H7.5c-1.38 0-2.5-1.12-2.5-2.5S6.12 2 7.5 2s4.5 5 4.5 5 1-5 4.5-5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5H12' }
 ];
 
 const scrollToSection = (event, href) => {

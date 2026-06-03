@@ -1,6 +1,6 @@
 <template>
   <section ref="sectionRef" class="py-5 px-8 bg-[url('/fotos/fondo/agradecimiento-mv.png')] md:bg-[url('/fotos/fondo/agradecimiento.png')] bg-cover bg-center bg-no-repeat text-center relative min-h-screen md:min-h-[50vh] flex items-center justify-center w-full">
-     <div class="absolute inset-0 bg-[#CEFAFE]/70 backdrop-blur-none"></div>
+     <div class="absolute inset-0 bg-[#CEFAFE]/50 backdrop-blur-none"></div>
     <div class="max-w-[800px] w-full mx-auto fade-in">
       
       <!-- Staggered Letter Entrance Animation for Title -->
@@ -22,7 +22,7 @@
 
       <!-- Smooth Slide & Fade Entrance for Countdown Circles -->
       <div 
-        class="grid grid-cols-2 place-items-center sm:flex sm:justify-center gap-y-6 gap-x-6 sm:gap-10 mx-auto max-w-[320px] sm:max-w-none transition-all duration-1000 ease-out transform"
+        class="grid grid-cols-2 place-items-center border-accent-gold sm:flex sm:justify-center gap-y-6 gap-x-6 sm:gap-10 mx-auto max-w-[320px] sm:max-w-none transition-all duration-1000 ease-out transform"
         :class="animateText ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'"
         style="transition-delay: 500ms;"
       >

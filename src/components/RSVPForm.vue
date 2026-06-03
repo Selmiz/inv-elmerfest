@@ -1,9 +1,9 @@
-<template>
-  <section style="background-image: url('/fotos/novios2.png')" class="py-24 px-8 bg-cover bg-center bg-fixed relative flex justify-center items-center before:content-[''] before:absolute before:inset-0 before:bg-black/40" id="asistencia">
+8E<template>
+  <section style="background-image: url('/fotos/mari-fam.jpg')" class="py-24 px-8 bg-cover bg-center bg-fixed relative flex justify-center items-center before:content-[''] before:absolute before:inset-0 before:bg-black/40" id="asistencia">
     <div class="relative z-10 w-full max-w-[600px] fade-in">
       <div class="bg-white/80 backdrop-blur-md p-12 max-[600px]:px-6 max-[600px]:py-8 rounded-[30px] shadow-[0_20px_40px_rgba(0,0,0,0.3)] text-center border border-white/20">
         <h2 class="font-accent text-[#034F3B] text-[2.3rem] md:text-[3rem] mb-2">Confirmar Asistencia</h2>
-        <p class="mb-8 subtitulo text-[#510424] drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] text-[1rem] md:text-[1.2rem]">Esperamos que nos puedas acompañar a nuestra <b>Celebración el día 30 de Diciembre de 2026</b> y hagamos un día tan especial. Ayúdanos a confirmar antes del 01 de Junio de 2026 para que el día de nuestra boda todo salga perfecto.</p>
+        <p class="mb-8 subtitulo text-[#510424] drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] text-[1rem] md:text-[1.2rem]">Esperamos tener el gusto de compartir este momento con usted. Le agradeceremos confirmar su asistencia..</p>
         
         <form @submit.prevent="submitForm">
           <div class="mb-6 text-left">
@@ -73,8 +73,8 @@ const isPastDeadline = computed(() => {
 const submitForm = () => {
   if (isPastDeadline.value) return;
   
-  const phoneNumber = '5219511197627';
-  const message = `Buen dia, soy ${form.value.name} te confirmo nuestra asistencia para ${form.value.guests} personas, espero que la pasemos increible, estamos muy emocionados por su gran boda. Saludos`;
+  const phoneNumber = '5219512161659';
+  const message = `Hola!!! Soy ${form.value.name} te escribo para confirmar nuestra asistencia para ${form.value.guests} personas, esperamos pasarla increíble ese día tan especial. Nos vemos pronto`;
   
   // URL Encode the message
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
