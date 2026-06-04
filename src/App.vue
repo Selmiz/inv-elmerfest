@@ -244,7 +244,7 @@ provide('audioState', {
 .pocket-front {
   position: absolute;
   inset: 0;
-  background:#344c3d;
+  background:#263c2f;
   clip-path: polygon(0 45%, 50% 65%, 100% 45%, 100% 100%, 0 100%);
   border-radius: 0 0 12px 12px;
   z-index: 3;

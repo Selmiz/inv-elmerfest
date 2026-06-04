@@ -107,15 +107,15 @@ const gratitudeLines = [
   [
     { text: "A ", bold: false },
     { text: "mis Padres", bold: true },
-    { text: ", gracias por su amor infinito, por cada sacrificio, Su esfuerzo, sus consejos han sido la base que me permitió llegar hasta aquí. Este logro también es suyo.", bold: false }
+    { text: ", gracias por su apoyo y amor infinito, por cada sacrificio, su esfuerzo y sus consejos han sido la base que me permitió llegar hasta aquí. Este logro también es suyo.", bold: false }
   ],
   [
     { text: "A ", bold: false },
-    { text: "mi Pareja", bold: true },
-    { text: ", gracias por estar a mi lado en cada momento. Fuiste mi impulso en los días difíciles y mi alegría en cada pequeño avance. Compartir este logro contigo lo hace aún más especial.", bold: false }
+    { text: "mi pareja", bold: true },
+    { text: ", gracias por estar a mi lado en cada momento fuiste mi impulso en los días difíciles.", bold: false }
   ],
   [
-    { text: "Hoy celebro este sueño cumplido, pero sobre todo celebro tenerlos en mi vida. Gracias por nunca soltar mi mano.", bold: false }
+    { text: "Hoy celebro este sueño cumplido, pero sobre todo celebro tener a mi familia y amigos en mi vida. Gracias por nunca soltar mi mano.", bold: false }
   ]
 ];
 

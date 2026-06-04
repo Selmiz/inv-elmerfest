@@ -3,7 +3,7 @@
      <div class="absolute inset-0 bg-black/50"></div>
      
      <div class="relative z-10 max-w-[900px] mx-auto fade-in">
-       <div class="bg-[#F0FDF4]/80 backdrop-blur-md rounded-[30px] p-10 md:p-16 shadow-[0_20px_50px_rgba(0,0,0,0.1)]">
+       <div class="bg-[#F0FDF4]/80 backdrop-blur-sm rounded-[30px] p-10 md:p-16 shadow-[0_20px_50px_rgba(0,0,0,0.1)]">
          <h2 
            class="font-playfair titulo text-[#022F2E] text-[2.5rem] mb-6 leading-tight transition-all duration-[1200ms] ease-out transform"
            :class="animateSection ? 'translate-x-0 opacity-100' : '-translate-x-16 opacity-0'"

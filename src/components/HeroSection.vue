@@ -6,7 +6,7 @@
     <div class="relative z-10 flex flex-col md:flex-row items-center justify-center gap-8 w-[95vw] max-w-[1100px] px-4 md:translate-y-[200px] lg:translate-y-[240px] fade-in">
       
       <!-- Card 1: Information Card -->
-      <div class="relative tarj px-6 py-8 md:px-8 md:py-10 w-full max-w-[360px] md:max-w-[480px] bg-[#BFCFBB]/80 backdrop-blur-md rounded-[40px] shadow-[0_15px_35px_rgba(0,0,0,0.15)] flex flex-col justify-center text-center transition-all duration-500 hover:scale-[1.02] border border-white/20">
+      <div class="relative tarj px-6 py-8 md:px-8 md:py-10 w-full max-w-[360px] md:max-w-[480px] bg-[#BFCFBB]/80 backdrop-blur-sm rounded-[40px] shadow-[0_15px_35px_rgba(0,0,0,0.15)] flex flex-col justify-center text-center transition-all duration-500 hover:scale-[1.02] border border-white/20">
         <h3 
           class="font-['Montserrat',sans-serif] uppercase text-[1.1rem] md:text-[1.3rem] text-white mb-3 tracking-[3px] transition-all duration-[1200ms] ease-out transform"
           :class="animateText ? 'translate-y-0 opacity-100' : '-translate-y-8 opacity-0'"

@@ -1,115 +1,118 @@
 <template>
   <section class="py-4 px-2 md:py-[2rem] md:px-[2rem] text-center min-h-screen flex items-center justify-center relative overflow-hidden" id="regalo">
+    
     <!-- Fondo adaptivo -->
     <div class="absolute inset-0 bg-[url('/fotos/fondo/regalo-mv.png')] md:bg-[url('/fotos/fondo/regalo.png')] bg-cover bg-center bg-no-repeat"></div>
-    
+    <div class="absolute inset-0 bg-black/30"></div>
     <div class="relative z-10 max-w-[800px] mx-auto fade-in">
       <div class="bg-transparent backdrop-blur-md rounded-[30px] p-2 md:p-8">
         
-        <div class="mb-8">       
-          <div class="flex flex-col md:flex-row gap-6 md:gap-8 justify-center items-stretch w-full mb-8">
+        <div class="mb-4">       
+          <div class="flex flex-col md:flex-row gap-3 md:gap-4 justify-center items-center w-full mb-4">
               <!-- Opción 1: Lluvia de Sobres -->
-              <div class="flex-1 bg-white/95 backdrop-blur-sm p-6 md:p-8 border border-white/40 border-t-[6px] border-t-accent-gold rounded-[30px] shadow-[0_15px_35px_rgba(0,0,0,0.1)] transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between items-center text-center">
+              <div class="bg-white/80 backdrop-blur-sm p-2 md:p-8 border border-white/40 border-t-[6px] border-t-accent-gold rounded-[30px] shadow-[0_15px_35px_rgba(0,0,0,0.1)] transition-all duration-300 hover:scale-[1.02] flex flex-col justify-center items-center text-center w-full md:w-[360px] md:h-[360px] md:aspect-square md:flex-none">
                 <div class="flex flex-col items-center w-full">
                   <!-- Icono de Sobre / Urna -->
-                  <div class="w-16 h-16 bg-[#FADBD8]/40 border border-accent-gold/30 rounded-full flex items-center justify-center mb-4 text-[#A3044C]">
-                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <div class="w-14 h-14 bg-[#FADBD8]/40 border border-accent-gold/30 rounded-full flex items-center justify-center mb-3 text-[#A3044C]">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1M8 8h8a1 1 0 011 1v4a1 1 0 01-1 1H8a1 1 0 01-1-1V9a1 1 0 011-1zM7.5 9.5L12 12l4.5-2.5M12 2v3m0 0l-2-1m2 1l2-1"></path>
                     </svg>
                   </div>
                   
-                  <h3 class="font-rouge-script text-[#344C3D] text-[2.5rem] md:text-[2.8rem] leading-none mb-1">Lluvia de Sobres</h3>
+                  <h3 class="font-rouge-script text-[#344C3D] text-[2.3rem] md:text-[2.6rem] leading-none mb-1">Lluvia de Sobres</h3>
                   
-                  <div class="flex items-center justify-center gap-1.5 mb-4">
+                  <div class="flex items-center justify-center gap-1.5 mb-3">
                     <span class="h-[1px] w-6 bg-accent-gold/50"></span>
                     <span class="text-xs text-accent-gold-dark font-['Montserrat',sans-serif] uppercase tracking-[1px]">En la fiesta</span>
                     <span class="h-[1px] w-6 bg-accent-gold/50"></span>
                   </div>
                   
-                  <p class="font-['Quicksand',sans-serif] text-[0.95rem] text-[#460809] leading-relaxed">
+                  <p class="font-['Quicksand',sans-serif] text-[0.85rem] md:text-[0.9rem] text-[#460809] leading-relaxed">
                    El mejor regalo es compartir este momento con ustedes. Pero si desean obsequiarme algo más, un aporte en efectivo en sobre será recibido con mucho cariño.
                   </p>
                 </div>
               </div>
               
               <!-- Opción 2: Transferencia -->
-              <div class="flex-1 bg-white/95 backdrop-blur-sm p-6 md:p-8 border border-white/40 border-t-[6px] border-t-accent-gold rounded-[30px] shadow-[0_15px_35px_rgba(0,0,0,0.1)] transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between items-center text-center relative">
-                <div class="flex flex-col items-center w-full">
-                  <!-- Icono de Transferencia -->
-                  <div class="w-16 h-16 bg-[#FADBD8]/40 border border-accent-gold/30 rounded-full flex items-center justify-center mb-4 text-[#A3044C]">
-                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
-                    </svg>
-                  </div>
-                  
-                  <h3 class="font-rouge-script text-[#344C3D] text-[2.5rem] md:text-[2.8rem] leading-none mb-1">Transferencia</h3>
-                  <div class="flex items-center justify-center gap-1.5 mb-4">
-                    <span class="h-[1px] w-6 bg-accent-gold/50"></span>
-                    <span class="text-xs text-accent-gold-dark font-['Montserrat',sans-serif] uppercase tracking-[1px]">Regalo Digital</span>
-                    <span class="h-[1px] w-6 bg-accent-gold/50"></span>
-                  </div>
-                  
-                  <p class="font-['Quicksand',sans-serif] text-[0.95rem] text-[#460809] leading-relaxed">
-                    Su compañía hará este día inolvidable. Cualquier muestra de afecto mediante transferencia será sinceramente apreciada.
-                  </p>
-
-                  <!-- CoDi QR Code Generator -->
-                  <div class="mt-1 pt-1  border-gray-100/50 w-full flex flex-col items-center">
-                    <h4 class="font-['Montserrat',sans-serif] text-[0.75rem] font-bold text-gray-500 uppercase tracking-wider mb-2">Generar QR de Pago (CoDi)</h4>
-                    
-                    <div class="w-full max-w-[240px] flex flex-col gap-2">
-                      <!-- Gift Amount Input -->
-                      <div class="relative w-full">
-                        <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 font-semibold text-xs">$</span>
-                        <input 
-                          type="number" 
-                          v-model.number="giftAmount" 
-                          placeholder="Ingresa tu regalo" 
-                          min="1"
-                          class="w-full pl-7 pr-3 py-1.5 bg-gray-50 border border-gray-200 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-accent-gold-dark focus:border-accent-gold-dark font-['Quicksand',sans-serif] text-[#1E1A4D] text-center"
-                        />
-                      </div>
-                      
-                      <!-- Generate Button -->
-                      <button 
-                        @click="generateCodiQR"
-                        class="w-full py-2 px-4 bg-[#344C3D] hover:bg-[#192E03] text-white font-sniglet text-[0.7rem] uppercase tracking-[1px] rounded-lg transition-colors duration-300 flex items-center justify-center gap-1.5 shadow-sm"
-                      >
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5.01 20H7a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"></path>
-                        </svg>
-                        Generar QR CoDi
-                      </button>
+              <div class="bg-white/80 backdrop-blur-sm p-2 md:p-8 border border-white/40 border-t-[6px] border-t-accent-gold rounded-[30px] shadow-[0_15px_35px_rgba(0,0,0,0.1)] transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between items-center text-center relative w-full md:w-[360px] md:h-[360px] md:aspect-square md:flex-none">
+                <div class="flex flex-col items-center w-full h-full justify-between">
+                  <div class="flex flex-col items-center w-full">
+                    <!-- Icono de Transferencia -->
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-[#FADBD8]/40 border border-accent-gold/30 rounded-full flex items-center justify-center mb-2 text-[#A3044C]">
+                      <svg class="w-6 h-6 md:w-7 md:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
+                      </svg>
                     </div>
                     
-                    <!-- QR Code Display Area (Transitions in when qrGenerated is true) -->
-                    <div v-if="qrGenerated" class="mt-3 flex flex-col items-center bg-white p-3 rounded-2xl border border-gray-100 shadow-sm w-full max-w-[240px] transition-all duration-300">
-                      <!-- Dynamic QR Code Image -->
-                      <div class="relative p-1 bg-white rounded-lg border border-gray-100">
-                        <img 
-                          :src="codiQrUrl" 
-                          alt="Código QR CoDi" 
-                          class="w-36 h-36 object-contain"
-                        />
-                        <!-- Mini Badge in the Center -->
-                        <div class="absolute inset-0 m-auto w-7 h-7 bg-white rounded-full border border-gray-200 flex items-center justify-center shadow-md">
-                          <span class="text-[0.65rem] font-bold text-[#097A3E]">CoDi</span>
+                    <h3 class="font-rouge-script text-[#344C3D] text-[2.2rem] md:text-[2.5rem] leading-none mb-1">Transferencia</h3>
+                    <div class="flex items-center justify-center gap-1.5 mb-2">
+                      <span class="h-[1px] w-6 bg-accent-gold/50"></span>
+                      <span class="text-xs text-accent-gold-dark font-['Montserrat',sans-serif] uppercase tracking-[1px]">Regalo Digital</span>
+                      <span class="h-[1px] w-6 bg-accent-gold/50"></span>
+                    </div>
+                    
+                    <p class="font-['Quicksand',sans-serif] text-[0.8rem] md:text-[0.85rem] text-[#460809] leading-relaxed mb-3">
+                      Su compañía hará este día inolvidable. Cualquier muestra de afecto mediante transferencia será sinceramente apreciada.
+                    </p>
+                  </div>
+
+                  <!-- Datos Bancarios & CoDi QR -->
+                  <div class="w-full flex flex-col md:flex-row justify-center items-center md:items-start gap-4">
+                    <!-- Datos Bancarios -->
+                    <div class="bg-gray-50/90 border border-gray-200/50 rounded-2xl p-2.5 w-full max-w-[280px] md:max-w-[170px] text-left font-['Quicksand',sans-serif] shadow-sm flex-none">
+                      <div class="mb-1">
+                        <span class="block text-[0.5rem] leading-[.5rem] font-bold text-gray-400 uppercase tracking-wider">Banco</span>
+                        <span class="text-[0.65rem] font-semibold text-[#1E1A4D] leading-tight">Santander</span>
+                      </div>
+                      <div class="mb-1">
+                        <span class="block text-[0.5rem] leading-[.65rem] font-bold text-gray-400 uppercase tracking-wider">Beneficiario</span>
+                        <span class="text-[0.65rem] font-semibold text-[#1E1A4D] leading-tight block">Maria Isabel Casas Valencia</span>
+                      </div>
+                      <div class="relative">
+                        <span class="block text-[0.5rem] font-bold text-gray-400 uppercase tracking-wider">CLABE</span>
+                        <div class="flex items-center justify-between gap-1 mt-0.5">
+                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">014610605907667466</span>
+                          <button 
+                            @click="copyCLABE" 
+                            class="p-1 bg-[#344C3D]/10 hover:bg-[#344C3D]/20 text-[#344C3D] rounded transition-colors duration-200"
+                            title="Copiar CLABE"
+                          >
+                            <svg v-if="!copied" class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                            </svg>
+                            <svg v-else class="w-2.5 h-2.5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                          </button>
                         </div>
                       </div>
-                      
-                      <span class="mt-2 text-xs font-bold text-[#097A3E] font-['Montserrat',sans-serif]">Regalo: ${{ giftAmountFormatted }} MXN</span>
-                      <span class="text-[0.6rem] text-gray-400 mt-0.5 text-center leading-tight">Escanea desde tu app bancaria móvil</span>
+                      <div class="relative">
+                        <span class="block text-[0.5rem] font-bold text-gray-400 uppercase tracking-wider">TARJETA</span>
+                        <div class="flex items-center justify-between gap-1 mt-0.5">
+                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">014610605907667466</span>
+                          <button 
+                            @click="copyCLABE" 
+                            class="p-1 bg-[#344C3D]/10 hover:bg-[#344C3D]/20 text-[#344C3D] rounded transition-colors duration-200"
+                            title="Copiar CLABE"
+                          >
+                            <svg v-if="!copied" class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                            </svg>
+                            <svg v-else class="w-2.5 h-2.5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
-
-        
-            </div>
-            
-            <!-- Mensaje de agradecimiento -->
-            <div class="mt-8 p-4 bg-white/80 backdrop-blur-sm border border-accent-gold/20 rounded-[20px] shadow-sm max-w-[500px] mx-auto">
-              <p class="font-accent text-[#A3044C] text-[1.8rem] md:text-[2.5rem] leading-none m-0">¡Gracias por su obsequio!</p>
-            </div>
+              </div>
+          </div>
+          
+          <!-- Mensaje de agradecimiento -->
+          <div class="p-2 bg-white/80 backdrop-blur-sm border border-accent-gold/20 rounded-[20px] shadow-sm max-w-[500px] mx-auto">
+            <p class="font-accent text-[#A3044C] text-[1.8rem] md:text-[2.5rem] leading-none m-0">¡Gracias por su obsequio!</p>
           </div>
         </div>
       </div>
@@ -118,43 +121,20 @@
 </template>
 
 <script setup>
-import { ref, computed } from 'vue';
+import { ref } from 'vue';
 
-// Enlace de transferencia para el botón (puedes reemplazarlo con tu link de Mercado Pago, PayPal o de tu banco)
-const transferUrl = ref('https://link.mercadopago.com.mx/tu-enlace');
+const copied = ref(false);
+const qrLoadError = ref(false);
 
-const copyStatus = ref('');
-const giftAmount = ref(null);
-const qrGenerated = ref(false);
-const codiQrUrl = ref('');
-
-const giftAmountFormatted = computed(() => {
-  return giftAmount.value ? giftAmount.value.toLocaleString('es-MX', { minimumFractionDigits: 2 }) : '0.00';
-});
-
-const generateCodiQR = () => {
-  if (!giftAmount.value || giftAmount.value <= 0) {
-    alert("Por favor ingresa un monto válido para tu regalo.");
-    return;
-  }
-  
-  // Construct dynamic data payload (mocking CoDi structure with real data)
-  const payload = `codi://cobro?v=1&c=1&banco=Santander&clabe=014610566866912304&beneficiario=Miky+Jimmy+Nava+Avalos&monto=${giftAmount.value}&concepto=Regalo+Graduacion&ref=${Math.floor(Math.random() * 900000) + 100000}`;
-  
-  // Generate QR code using public api
-  codiQrUrl.value = `https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=${encodeURIComponent(payload)}`;
-  qrGenerated.value = true;
-};
-
-const copyToClipboard = async (text, label) => {
+const copyCLABE = async () => {
   try {
-    // Attempt standard modern way
+    const clabeText = '014610605907667466';
     if (navigator.clipboard && window.isSecureContext) {
-      await navigator.clipboard.writeText(text);
+      await navigator.clipboard.writeText(clabeText);
     } else {
-      // Fallback for non-secure contexts or older mobile browsers
+      // Fallback para navegadores antiguos o móviles en contextos no seguros
       const textArea = document.createElement("textarea");
-      textArea.value = text;
+      textArea.value = clabeText;
       textArea.style.position = "fixed";
       textArea.style.left = "-9999px";
       textArea.style.top = "0";
@@ -164,14 +144,17 @@ const copyToClipboard = async (text, label) => {
       document.execCommand('copy');
       document.body.removeChild(textArea);
     }
-    
-    copyStatus.value = label;
+    copied.value = true;
     setTimeout(() => {
-      copyStatus.value = '';
+      copied.value = false;
     }, 2000);
   } catch (err) {
     console.error('Error al copiar:', err);
   }
+};
+
+const handleQrError = () => {
+  qrLoadError.value = true;
 };
 </script>
 

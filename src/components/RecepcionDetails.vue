@@ -5,43 +5,47 @@
      <div class="max-w-[1050px] w-full mx-auto relative z-10 flex justify-center">
        
        <!-- Tarjeta de Detalles de la Celebración -->
-       <div class="bg-[#F0FDF4]/80 backdrop-blur-md p-6 sm:p-8 md:p-[3.5rem_2.5rem] rounded-[40px] shadow-[0_20px_50px_rgba(0,0,0,0.15)] border border-t-[6px] border-t-accent-gold transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between w-full max-w-[550px]" id="recepcion-info">
+       <div class="bg-[#F0FDF4]/75 backdrop-blur-sm p-6 sm:p-8 md:p-[3.5rem_2.5rem] rounded-[40px] shadow-[0_20px_50px_rgba(0,0,0,0.15)] border border-t-[6px] border-t-accent-gold transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between w-full max-w-[550px]" id="recepcion-info">
          <div class="flex-grow flex flex-col justify-center">
            
            <!-- Encabezado con Icono y Adornos -->
            <div class="mb-4">
              <h2 
-               class="font-playfair titulo text-[#022F2E] text-[3rem] leading-tight transition-all duration-[1400ms] ease-out transform"
+               class="font-playfair titulo text-[#022F2E] text-[3.5rem] leading-tight transition-all duration-[1400ms] ease-out transform"
                :class="animateSection ? 'translate-x-0 opacity-100' : '-translate-x-16 opacity-0'"
              >Celebración</h2>
              <div class="flex items-center justify-center gap-3 mt-2">
                <span class="h-[1px] w-8 bg-accent-gold/30"></span>
                <svg class="w-8 h-8 text-[#A3044C] animate-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                 <path d="M4 20l5-5 3 3-5 5z" fill="currentColor" fill-opacity="0.1" />
-                 <path d="M4 20l5-5" />
-                 <path d="M12 6l1-2" />
-                 <path d="M15 8l2-1" />
-                 <path d="M18 12l2-.5" />
-                 <path d="M14 14l2 2" />
-                 <path d="M10 9l-2-2" />
-                 <circle cx="17" cy="5" r="1" fill="currentColor" />
-                 <circle cx="21" cy="9" r="1.5" fill="currentColor" />
-                 <circle cx="13" cy="11" r="1" fill="currentColor" />
+                 <!-- Bottle -->
+                 <path d="M8 3h2v5c0 2 2 3 2 5v8H6v-8c0-2 2-3 2-5V3z" />
+                 <path d="M6 14h6" />
+                 <path d="M6 18h6" />
+                 
+                 <!-- Glass -->
+                 <path d="M13 11v4a3 3 0 0 0 6 0v-4z" />
+                 <path d="M16 18v3" />
+                 <path d="M14 21h4" />
+
+                 <!-- Bubbles/Cheers -->
+                 <circle cx="15" cy="8" r="0.5" fill="currentColor" />
+                 <circle cx="17" cy="6" r="0.5" fill="currentColor" />
+                 <circle cx="11" cy="6" r="0.5" fill="currentColor" />
                </svg>
                <span class="h-[1px] w-8 bg-accent-gold/30"></span>
              </div>
            </div>
 
            <!-- Fecha y Hora (Caja Destacada) -->
-           <div class="my-6 py-4 px-6 bg-[#BFCFBB]/50 rounded-[20px] border border-accent-gold/20 inline-block mx-auto max-w-[280px] w-full shadow-sm">
-             <p class="font-kiwi-maru text-[1.7em] text-[#441306] drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] mb-1 leading-none">11 de Julio 2026</p>
-             <p class="font-kiwi-maru text-[1.5em] text-[#7B3306] tracking-wide leading-none m-0">15:00 hrs</p>
+           <div class="my-6 py-4 px-6 bg-[#BFCFBB]/50 fecha-hora rounded-[20px] border border-accent-gold/20 inline-block mx-auto max-w-[280px] w-full shadow-sm">
+             <p class="font-['Montserrat',sans-serif] text-[1.7em] text-[#441306] font-semibold drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] mb-1 leading-none">11 de Julio 2026</p>
+             <p class="font-['Montserrat',sans-serif] text-[1.5em] text-[#7B3306] tracking-wide leading-none m-0">15:00 hrs</p>
            </div>
 
            <!-- Datos del Lugar y Dirección -->
            <div class="space-y-4 mt-2">
              <h3 
-               class="font-montecarlo rancho text-[3.2rem] md:text-[3.8rem] text-[#0D542B] leading-none mb-1 drop-shadow-[0_1px_1px_rgba(0,0,0,0.05)] transition-all duration-[1400ms] delay-[300ms] ease-out transform"
+               class="font-montecarlo rancho text-[3.5rem] md:text-[3.8rem] text-[#344c3d] leading-none mb-1 drop-shadow-[0_1px_1px_rgba(0,0,0,0.05)] transition-all duration-[1400ms] delay-[300ms] ease-out transform"
                :class="animateSection ? 'translate-x-0 opacity-100' : '-translate-x-16 opacity-0'"
              >
                Rancho familiar</h3>
@@ -50,7 +54,7 @@
                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
                </svg>
-               <p class="font-['Quicksand',sans-serif] text-[0.95rem] leading-relaxed m-0 text-center">
+               <p class="font-['Quicksand',sans-serif] text-[1rem] leading-relaxed m-0 text-center">
                  Colonia La Labor del Rosario
                </p>
              </div>

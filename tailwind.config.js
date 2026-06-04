@@ -29,7 +29,7 @@ export default {
         'rouge-script': ['Rouge Script', 'cursive']
       },
       colors: {
-        'accent-gold': '#032E15',
+        'accent-gold': '#344c3d',
         'accent-gold-dark': '#032E15',
         'text-main': '#2A3B35',
         'text-muted': '#597368'
