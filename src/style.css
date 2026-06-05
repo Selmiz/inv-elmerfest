@@ -71,3 +71,17 @@
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+/* Corregir problemas de fondo fijo (bg-fixed) en dispositivos móviles y iOS */
+@media (hover: none) {
+  .bg-fixed {
+    background-attachment: scroll !important;
+  }
+}
+
+@supports (-webkit-touch-callout: none) {
+  .bg-fixed {
+    background-attachment: scroll !important;
+  }
+}
+
