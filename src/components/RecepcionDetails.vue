@@ -39,7 +39,7 @@
            <!-- Fecha y Hora (Caja Destacada) -->
            <div class="my-6 py-4 px-6 bg-[#BFCFBB]/50 fecha-hora rounded-[20px] border border-accent-gold/20 inline-block mx-auto max-w-[280px] w-full shadow-sm">
              <p class="font-['Montserrat',sans-serif] text-[1.7em] text-[#441306] font-semibold drop-shadow-[0_1px_1px_rgba(0,0,0,0.1)] mb-1 leading-none">11 de Julio 2026</p>
-             <p class="font-['Montserrat',sans-serif] text-[1.5em] text-[#7B3306] tracking-wide leading-none m-0">15:00 hrs</p>
+             <p class="font-['Montserrat',sans-serif] text-[1.5em] text-[#7B3306] tracking-wide leading-none m-0">02:00 p.m.</p>
            </div>
 
            <!-- Datos del Lugar y Dirección -->
@@ -54,7 +54,7 @@
                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
                </svg>
-               <p class="font-['Quicksand',sans-serif] text-[1rem] leading-relaxed m-0 text-center">
+               <p class="font-['Quicksand',sans-serif] font-semibold text-[1rem] leading-relaxed m-0 text-center">
                  Colonia La Labor del Rosario
                </p>
              </div>

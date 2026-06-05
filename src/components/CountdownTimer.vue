@@ -50,7 +50,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue';
 
-const targetDate = new Date('2026-07-11T14:30:00-06:00').getTime();
+const targetDate = new Date('2026-07-11T14:00:00-06:00').getTime();
 
 const days = ref(0);
 const hours = ref(0);

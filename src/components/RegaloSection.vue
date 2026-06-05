@@ -52,7 +52,7 @@
                     </div>
                     
                     <p class="font-['Quicksand',sans-serif] text-[0.8rem] md:text-[0.85rem] text-[#460809] leading-relaxed mb-3">
-                      Su compañía hará este día inolvidable. Cualquier muestra de afecto mediante transferencia será sinceramente apreciada.
+                      Opcionalmente, cualquier detalle de corazon será sinceramente apreciada.
                     </p>
                   </div>
 
@@ -71,7 +71,7 @@
                       <div class="relative">
                         <span class="block text-[0.5rem] font-bold text-gray-400 uppercase tracking-wider">CLABE</span>
                         <div class="flex items-center justify-between gap-1 mt-0.5">
-                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">014610605907667466</span>
+                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">numeros</span>
                           <button 
                             @click="copyCLABE" 
                             class="p-1 bg-[#344C3D]/10 hover:bg-[#344C3D]/20 text-[#344C3D] rounded transition-colors duration-200"
@@ -89,7 +89,7 @@
                       <div class="relative">
                         <span class="block text-[0.5rem] font-bold text-gray-400 uppercase tracking-wider">TARJETA</span>
                         <div class="flex items-center justify-between gap-1 mt-0.5">
-                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">014610605907667466</span>
+                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">numeros</span>
                           <button 
                             @click="copyCLABE" 
                             class="p-1 bg-[#344C3D]/10 hover:bg-[#344C3D]/20 text-[#344C3D] rounded transition-colors duration-200"

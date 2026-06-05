@@ -115,7 +115,7 @@ const gratitudeLines = [
     { text: ", gracias por estar a mi lado en cada momento fuiste mi impulso en los días difíciles.", bold: false }
   ],
   [
-    { text: "Hoy celebro este sueño cumplido, pero sobre todo celebro tener a mi familia y amigos en mi vida. Gracias por nunca soltar mi mano.", bold: false }
+    { text: "Hoy celebro este sueño cumplido, pero sobre todo celebro tener a mi familia y mi pareja en mi vida. Gracias por nunca soltar mi mano.", bold: false }
   ]
 ];
 
