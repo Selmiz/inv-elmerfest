@@ -34,7 +34,7 @@
               </div>
               
               <!-- Opción 2: Transferencia -->
-              <div class="bg-white/80 backdrop-blur-sm p-2 md:p-8 border border-white/40 border-t-[6px] border-t-accent-gold rounded-[30px] shadow-[0_15px_35px_rgba(0,0,0,0.1)] transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between items-center text-center relative w-full md:w-[360px] md:h-[360px] md:aspect-square md:flex-none">
+              <div class="bg-white/80 backdrop-blur-sm p-3 md:py-6 md:px-8 border border-white/40 border-t-[6px] border-t-accent-gold rounded-[30px] shadow-[0_15px_35px_rgba(0,0,0,0.1)] transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between items-center text-center relative w-full md:w-[360px] md:h-[360px] md:aspect-square md:flex-none">
                 <div class="flex flex-col items-center w-full h-full justify-between">
                   <div class="flex flex-col items-center w-full">
                     <!-- Icono de Transferencia -->
@@ -51,33 +51,33 @@
                       <span class="h-[1px] w-6 bg-accent-gold/50"></span>
                     </div>
                     
-                    <p class="font-['Quicksand',sans-serif] text-[0.8rem] md:text-[0.85rem] text-[#460809] leading-relaxed mb-3">
+                    <p class="font-['Quicksand',sans-serif] text-[0.85rem] md:text-[0.85rem] text-[#460809] leading-tight mb-3">
                       Opcionalmente, cualquier detalle de corazon será sinceramente apreciada.
                     </p>
                   </div>
 
                   <!-- Datos Bancarios & CoDi QR -->
-                  <div class="w-full flex flex-col md:flex-row justify-center items-center md:items-start gap-4">
-                    <!-- Datos Bancarios -->
-                    <div class="bg-gray-50/90 border border-gray-200/50 rounded-2xl p-2.5 w-full max-w-[280px] md:max-w-[170px] text-left font-['Quicksand',sans-serif] shadow-sm flex-none">
+                  <div class="w-full flex flex-col justify-center items-center gap-2">
+                    <p class="text-[0.62rem] md:text-[0.68rem] text-[#344C3D]/80 font-['Quicksand',sans-serif] font-semibold italic max-w-[280px] leading-tight text-center">
+                      Concepto: agregar de parte de quien envía.<br>Beneficiario y CLABE se pueden copiar en el icono.
+                    </p>
+                    <div class="w-full flex flex-col md:flex-row justify-center items-center md:items-start gap-4">
+                      <!-- Datos Bancarios -->
+                      <div class="bg-gray-50/90 border border-gray-200/50 rounded-2xl p-2.5 w-full max-w-[280px] md:max-w-[170px] text-left font-['Quicksand',sans-serif] shadow-sm flex-none">
                       <div class="mb-1">
-                        <span class="block text-[0.5rem] leading-[.5rem] font-bold text-gray-400 uppercase tracking-wider">Banco</span>
-                        <span class="text-[0.65rem] font-semibold text-[#1E1A4D] leading-tight">Santander</span>
+                        <span class="block text-[0.5rem] leading-[.65rem] font-bold text-gray-400 uppercase tracking-wider">Banco</span>
+                        <span class="text-[0.65rem] font-semibold text-[#1E1A4D] leading-tight">BBVA</span>
                       </div>
                       <div class="mb-1">
                         <span class="block text-[0.5rem] leading-[.65rem] font-bold text-gray-400 uppercase tracking-wider">Beneficiario</span>
-                        <span class="text-[0.65rem] font-semibold text-[#1E1A4D] leading-tight block">Maria Isabel Casas Valencia</span>
-                      </div>
-                      <div class="relative">
-                        <span class="block text-[0.5rem] font-bold text-gray-400 uppercase tracking-wider">CLABE</span>
                         <div class="flex items-center justify-between gap-1 mt-0.5">
-                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">numeros</span>
+                          <span class="text-[0.65rem] font-semibold text-[#1E1A4D] leading-tight select-all">Maria Isabel Casas Valencia</span>
                           <button 
-                            @click="copyCLABE" 
-                            class="p-1 bg-[#344C3D]/10 hover:bg-[#344C3D]/20 text-[#344C3D] rounded transition-colors duration-200"
-                            title="Copiar CLABE"
+                            @click="copyName" 
+                            class="p-1 bg-[#344C3D]/10 hover:bg-[#344C3D]/20 text-[#344C3D] rounded transition-colors duration-200 flex-none"
+                            title="Copiar Nombre"
                           >
-                            <svg v-if="!copied" class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg v-if="!copiedName" class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
                             </svg>
                             <svg v-else class="w-2.5 h-2.5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -87,9 +87,9 @@
                         </div>
                       </div>
                       <div class="relative">
-                        <span class="block text-[0.5rem] font-bold text-gray-400 uppercase tracking-wider">TARJETA</span>
+                        <span class="block text-[0.5rem] font-bold text-gray-400 uppercase tracking-wider">CLABE</span>
                         <div class="flex items-center justify-between gap-1 mt-0.5">
-                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">numeros</span>
+                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">012180015736301219</span>
                           <button 
                             @click="copyCLABE" 
                             class="p-1 bg-[#344C3D]/10 hover:bg-[#344C3D]/20 text-[#344C3D] rounded transition-colors duration-200"
@@ -108,6 +108,7 @@
                   </div>
                 </div>
               </div>
+            </div>
           </div>
           
           <!-- Mensaje de agradecimiento -->
@@ -124,7 +125,34 @@
 import { ref } from 'vue';
 
 const copied = ref(false);
+const copiedName = ref(false);
 const qrLoadError = ref(false);
+
+const copyName = async () => {
+  try {
+    const nameText = 'Maria Isabel Casas Valencia';
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(nameText);
+    } else {
+      const textArea = document.createElement("textarea");
+      textArea.value = nameText;
+      textArea.style.position = "fixed";
+      textArea.style.left = "-9999px";
+      textArea.style.top = "0";
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textArea);
+    }
+    copiedName.value = true;
+    setTimeout(() => {
+      copiedName.value = false;
+    }, 2000);
+  } catch (err) {
+    console.error('Error al copiar:', err);
+  }
+};
 
 const copyCLABE = async () => {
   try {

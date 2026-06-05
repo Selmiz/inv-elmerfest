@@ -1,6 +1,6 @@
 <template>
   <section ref="sectionRef" class="py-5 px-8 bg-[url('/fotos/fondo/agradecimiento-mv.png')] md:bg-[url('/fotos/fondo/agradecimiento.png')] bg-cover bg-center bg-no-repeat text-center relative min-h-screen md:min-h-[50vh] flex items-center justify-center w-full">
-    <div class="absolute inset-0 bg-black/60"></div>
+    <div class="absolute inset-0 bg-black/50"></div>
     <div class="max-w-[800px] w-full mx-auto fade-in">
       
       <!-- Staggered Letter Entrance Animation for Title -->
@@ -26,19 +26,19 @@
         :class="animateText ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'"
         style="transition-delay: 500ms;"
       >
-        <div class="flex flex-col items-center justify-center w-[110px] h-[110px] sm:w-[120px] sm:h-[120px] bg-[#BFCFBB] rounded-full shadow-[0_5px_15px_rgba(0,0,0,0.05)]">
+        <div class="flex flex-col items-center justify-center w-[110px] h-[110px] sm:w-[120px] sm:h-[120px] bg-white rounded-full shadow-[0_5px_15px_rgba(0,0,0,0.05)]">
           <span class="font-sarpanch text-[2.2rem] sm:text-[2.5rem] font-semibold text-text-main leading-none">{{ days }}</span>
           <span class="text-[0.7rem] sm:text-[0.85rem] uppercase tracking-[1px] text-text-muted mt-1">Días</span>
         </div>
-        <div class="flex flex-col items-center justify-center w-[110px] h-[110px] sm:w-[120px] sm:h-[120px] bg-[#BFCFBB] rounded-full shadow-[0_5px_15px_rgba(0,0,0,0.05)]">
+        <div class="flex flex-col items-center justify-center w-[110px] h-[110px] sm:w-[120px] sm:h-[120px] bg-white rounded-full shadow-[0_5px_15px_rgba(0,0,0,0.05)]">
           <span class="font-sarpanch text-[2.2rem] sm:text-[2.5rem] font-semibold text-text-main leading-none">{{ hours }}</span>
           <span class="text-[0.7rem] sm:text-[0.85rem] uppercase tracking-[1px] text-text-muted mt-1">Hrs</span>
         </div>
-        <div class="flex flex-col items-center justify-center w-[110px] h-[110px] sm:w-[120px] sm:h-[120px] bg-[#BFCFBB] rounded-full shadow-[0_5px_15px_rgba(0,0,0,0.05)]">
+        <div class="flex flex-col items-center justify-center w-[110px] h-[110px] sm:w-[120px] sm:h-[120px] bg-white rounded-full shadow-[0_5px_15px_rgba(0,0,0,0.05)]">
           <span class="font-sarpanch text-[2.2rem] sm:text-[2.5rem] font-semibold text-text-main leading-none">{{ minutes }}</span>
           <span class="text-[0.7rem] sm:text-[0.85rem] uppercase tracking-[1px] text-text-muted mt-1">Min</span>
         </div>
-        <div class="flex flex-col items-center justify-center w-[110px] h-[110px] sm:w-[120px] sm:h-[120px] bg-[#BFCFBB] rounded-full shadow-[0_5px_15px_rgba(0,0,0,0.05)]">
+        <div class="flex flex-col items-center justify-center w-[110px] h-[110px] sm:w-[120px] sm:h-[120px] bg-white rounded-full shadow-[0_5px_15px_rgba(0,0,0,0.05)]">
           <span class="font-sarpanch text-[2.2rem] sm:text-[2.5rem] font-semibold text-text-main leading-none">{{ seconds }}</span>
           <span class="text-[0.7rem] sm:text-[0.85rem] uppercase tracking-[1px] text-text-muted mt-1">Seg</span>
         </div>
