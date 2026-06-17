@@ -26,7 +26,8 @@ export default {
         'sarpanch': ['Sarpanch', 'sans-serif'],
         'charm': ['Charm', 'cursive'],
         'montecarlo': ['MonteCarlo', 'cursive'],
-        'rouge-script': ['Rouge Script', 'cursive']
+        'rouge-script': ['Rouge Script', 'cursive'],
+        'carattere': ['Carattere', 'cursive']
       },
       colors: {
         'accent-gold': '#344c3d',

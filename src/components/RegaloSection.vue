@@ -1,201 +1,150 @@
 <template>
-  <section class="py-4 px-2 md:py-[2rem] md:px-[2rem] text-center min-h-screen flex items-center justify-center relative overflow-hidden" id="regalo">
+  <section ref="sectionRef" class="py-20 px-6 text-center min-h-screen flex items-center justify-center relative overflow-hidden select-none [clip-path:inset(0)]" id="regalo">
     
-    <!-- Fondo adaptivo -->
-    <div class="absolute inset-0 bg-[url('/fotos/fondo/regalo-mv.png')] md:bg-[url('/fotos/fondo/regalo.png')] bg-cover bg-center bg-no-repeat"></div>
-    <div class="absolute inset-0 bg-black/30"></div>
-    <div class="relative z-10 max-w-[800px] mx-auto fade-in">
-      <div class="bg-transparent backdrop-blur-md rounded-[30px] p-2 md:p-8">
+    <!-- Background Image -->
+    <div class="absolute inset-0 pointer-events-none [clip-path:inset(0)] z-0">
+      <picture class="fixed inset-0 w-full h-full pointer-events-none">
+        <source srcset="/fotos/fondo/regalo.webp" type="image/webp">
+        <img src="/fotos/fondo/regalo.png" class="fixed inset-0 w-full h-full object-cover object-center pointer-events-none" />
+      </picture>
+    </div>
+    
+    <div 
+      class="relative z-10 max-w-[850px] mx-auto px-2 w-full transition-all duration-[1200ms] ease-out transform"
+      :class="animateSection ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'"
+    >
+      <div class="bg-white/60 backdrop-blur-md rounded-[50px] p-6 sm:p-10 md:p-12 border-4 border-white/60 shadow-[0_20px_50px_rgba(0,92,158,0.15)]">
         
-        <div class="mb-4">       
-          <div class="flex flex-col md:flex-row gap-3 md:gap-4 justify-center items-center w-full mb-4">
-              <!-- Opción 1: Lluvia de Sobres -->
-              <div class="bg-white/80 backdrop-blur-sm p-2 md:p-8 border border-white/40 border-t-[6px] border-t-accent-gold rounded-[30px] shadow-[0_15px_35px_rgba(0,0,0,0.1)] transition-all duration-300 hover:scale-[1.02] flex flex-col justify-center items-center text-center w-full md:w-[360px] md:h-[360px] md:aspect-square md:flex-none">
-                <div class="flex flex-col items-center w-full">
-                  <!-- Icono de Sobre / Urna -->
-                  <div class="w-14 h-14 bg-[#FADBD8]/40 border border-accent-gold/30 rounded-full flex items-center justify-center mb-3 text-[#A3044C]">
-                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1M8 8h8a1 1 0 011 1v4a1 1 0 01-1 1H8a1 1 0 01-1-1V9a1 1 0 011-1zM7.5 9.5L12 12l4.5-2.5M12 2v3m0 0l-2-1m2 1l2-1"></path>
-                    </svg>
-                  </div>
-                  
-                  <h3 class="font-rouge-script text-[#344C3D] text-[2.3rem] md:text-[2.6rem] leading-none mb-1">Lluvia de Sobres</h3>
-                  
-                  <div class="flex items-center justify-center gap-1.5 mb-3">
-                    <span class="h-[1px] w-6 bg-accent-gold/50"></span>
-                    <span class="text-xs text-accent-gold-dark font-['Montserrat',sans-serif] uppercase tracking-[1px]">En la fiesta</span>
-                    <span class="h-[1px] w-6 bg-accent-gold/50"></span>
-                  </div>
-                  
-                  <p class="font-['Quicksand',sans-serif] text-[0.85rem] md:text-[0.9rem] text-[#460809] leading-relaxed">
-                   El mejor regalo es compartir este momento con ustedes. Pero si desean obsequiarme algo más, un aporte en efectivo en sobre será recibido con mucho cariño.
-                  </p>
-                </div>
+        <!-- Section Header -->
+        <div class="mb-8 flex flex-col items-center">
+          <span class="text-4xl icon-sobre block mb-2">💵</span>
+          <h2 class="font-lobster text-[#F54927] text-[3rem] sm:text-[3.8rem] leading-none mb-2 transition-all duration-[1400ms] ease-out transform"
+              :class="animateSection ? 'translate-x-0 opacity-100' : '-translate-x-16 opacity-0'">Regalo</h2>
+          <p class="font-sniglet text-gray-500 text-sm max-w-[380px] leading-none mx-auto">
+            Su presencia en esta celebración es, sin duda, el mejor regalo que podemos recibir.
+          </p>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-5 justify-center items-center w-full mb-8">
+          
+          <!-- Card 1: Lluvia de Sobres -->
+          <div class="bg-white/95 p-6 sm:p-8 border-2 border-[#FFE894] border-t-[8px] border-t-[#FFE894] rounded-[40px] shadow-[0_10px_25px_rgba(0,0,0,0.05)] transition-all duration-300 hover:scale-[1.02] flex flex-col justify-center items-center text-center w-full md:w-[360px] md:h-[380px] md:flex-none">
+            <div class="flex flex-col items-center w-full">
+              <!-- Envelope / Lifesaver Icon -->
+              <div class="w-16 h-16 bg-[#FF5E62]/10 border border-[#FF5E62]/30 rounded-full flex items-center justify-center mb-4 text-[#FF5E62]">
+                 <span class="text-3xl icon-dinero block mb-2">✉️</span>
               </div>
               
-              <!-- Opción 2: Transferencia -->
-              <div class="bg-white/80 backdrop-blur-sm p-3 md:py-6 md:px-8 border border-white/40 border-t-[6px] border-t-accent-gold rounded-[30px] shadow-[0_15px_35px_rgba(0,0,0,0.1)] transition-all duration-300 hover:scale-[1.02] flex flex-col justify-between items-center text-center relative w-full md:w-[360px] md:h-[360px] md:aspect-square md:flex-none">
-                <div class="flex flex-col items-center w-full h-full justify-between">
-                  <div class="flex flex-col items-center w-full">
-                    <!-- Icono de Transferencia -->
-                    <div class="w-12 h-12 md:w-14 md:h-14 bg-[#FADBD8]/40 border border-accent-gold/30 rounded-full flex items-center justify-center mb-2 text-[#A3044C]">
-                      <svg class="w-6 h-6 md:w-7 md:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
-                      </svg>
-                    </div>
-                    
-                    <h3 class="font-rouge-script text-[#344C3D] text-[2.2rem] md:text-[2.5rem] leading-none mb-1">Transferencia</h3>
-                    <div class="flex items-center justify-center gap-1.5 mb-2">
-                      <span class="h-[1px] w-6 bg-accent-gold/50"></span>
-                      <span class="text-xs text-accent-gold-dark font-['Montserrat',sans-serif] uppercase tracking-[1px]">Regalo Digital</span>
-                      <span class="h-[1px] w-6 bg-accent-gold/50"></span>
-                    </div>
-                    
-                    <p class="font-['Quicksand',sans-serif] text-[0.85rem] md:text-[0.85rem] text-[#460809] leading-tight mb-3">
-                      Opcionalmente, cualquier detalle de corazon será sinceramente apreciada.
-                    </p>
-                  </div>
-
-                  <!-- Datos Bancarios & CoDi QR -->
-                  <div class="w-full flex flex-col justify-center items-center gap-2">
-                    <p class="text-[0.62rem] md:text-[0.68rem] text-[#344C3D]/80 font-['Quicksand',sans-serif] font-semibold italic max-w-[280px] leading-tight text-center">
-                      Concepto: agregar de parte de quien envía.<br>Beneficiario y CLABE se pueden copiar en el icono.
-                    </p>
-                    <div class="w-full flex flex-col md:flex-row justify-center items-center md:items-start gap-4">
-                      <!-- Datos Bancarios -->
-                      <div class="bg-gray-50/90 border border-gray-200/50 rounded-2xl p-2.5 w-full max-w-[280px] md:max-w-[170px] text-left font-['Quicksand',sans-serif] shadow-sm flex-none">
-                      <div class="mb-1">
-                        <span class="block text-[0.5rem] leading-[.65rem] font-bold text-gray-400 uppercase tracking-wider">Banco</span>
-                        <span class="text-[0.65rem] font-semibold text-[#1E1A4D] leading-tight">BBVA</span>
-                      </div>
-                      <div class="mb-1">
-                        <span class="block text-[0.5rem] leading-[.65rem] font-bold text-gray-400 uppercase tracking-wider">Beneficiario</span>
-                        <div class="flex items-center justify-between gap-1 mt-0.5">
-                          <span class="text-[0.65rem] font-semibold text-[#1E1A4D] leading-tight select-all">Maria Isabel Casas Valencia</span>
-                          <button 
-                            @click="copyName" 
-                            class="p-1 bg-[#344C3D]/10 hover:bg-[#344C3D]/20 text-[#344C3D] rounded transition-colors duration-200 flex-none"
-                            title="Copiar Nombre"
-                          >
-                            <svg v-if="!copiedName" class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
-                            </svg>
-                            <svg v-else class="w-2.5 h-2.5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
-                            </svg>
-                          </button>
-                        </div>
-                      </div>
-                      <div class="relative">
-                        <span class="block text-[0.5rem] font-bold text-gray-400 uppercase tracking-wider">CLABE</span>
-                        <div class="flex items-center justify-between gap-1 mt-0.5">
-                          <span class="text-[0.65rem] font-mono font-semibold text-[#1E1A4D] select-all">012180015736301219</span>
-                          <button 
-                            @click="copyCLABE" 
-                            class="p-1 bg-[#344C3D]/10 hover:bg-[#344C3D]/20 text-[#344C3D] rounded transition-colors duration-200"
-                            title="Copiar CLABE"
-                          >
-                            <svg v-if="!copied" class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
-                            </svg>
-                            <svg v-else class="w-2.5 h-2.5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
-                            </svg>
-                          </button>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <h3 class="font-lobster efect text-[#C6185C] text-[2rem] sm:text-[2.2rem] leading-none mb-3">Efectivo</h3>
+              
+             
+              
+              <p class="font-sniglet text-[0.88rem] text-[#312C85] leading-relaxed">
+                No obstante, debido a que próximamente emprenderemos un viaje y nos resulta complicado trasladar obsequios materiales, sugerimos un <b> regalo en efectivo </b>en sobre aunque lo más importante es que festejes conmigo, me hará muy feliz verte ahí.
+              </p>
             </div>
           </div>
-          
-          <!-- Mensaje de agradecimiento -->
-          <div class="p-2 bg-white/80 backdrop-blur-sm border border-accent-gold/20 rounded-[20px] shadow-sm max-w-[500px] mx-auto">
-            <p class="font-accent text-[#A3044C] text-[1.8rem] md:text-[2.5rem] leading-none m-0">¡Gracias por su obsequio!</p>
-          </div>
         </div>
+        
+        <!-- Thanks footer -->
+        <div class="p-3 bg-[#00A3FF]/10 border border-[#00A3FF]/20 rounded-[25px] max-w-[500px] mx-auto mt-6">
+          <p class="font-lobster text-[#034F3B] text-[1.8rem] sm:text-[2.2rem] leading-none m-0">
+            ¡Muchas gracias!
+          </p>
+        </div>
+
       </div>
     </div>
   </section>
 </template>
 
 <script setup>
-import { ref } from 'vue';
+import { ref, onMounted, onUnmounted } from 'vue';
 
-const copied = ref(false);
+const sectionRef = ref(null);
+const animateSection = ref(false);
+let observer = null;
+
+onMounted(() => {
+  observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateSection.value = true;
+        if (observer) observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.15
+  });
+
+  if (sectionRef.value) {
+    observer.observe(sectionRef.value);
+  }
+});
+
+onUnmounted(() => {
+  if (observer) {
+    observer.disconnect();
+  }
+});
+
+const copiedCLABE = ref(false);
 const copiedName = ref(false);
-const qrLoadError = ref(false);
+
+const nameText = 'Maria Isabel Casas Valencia';
+const clabeText = '012180015736301219';
+
+const copyTextToClipboard = async (text) => {
+  if (navigator.clipboard && window.isSecureContext) {
+    await navigator.clipboard.writeText(text);
+  } else {
+    const textArea = document.createElement("textarea");
+    textArea.value = text;
+    textArea.style.position = "fixed";
+    textArea.style.left = "-9999px";
+    textArea.style.top = "0";
+    document.body.appendChild(textArea);
+    textArea.focus();
+    textArea.select();
+    document.execCommand('copy');
+    document.body.removeChild(textArea);
+  }
+};
 
 const copyName = async () => {
   try {
-    const nameText = 'Maria Isabel Casas Valencia';
-    if (navigator.clipboard && window.isSecureContext) {
-      await navigator.clipboard.writeText(nameText);
-    } else {
-      const textArea = document.createElement("textarea");
-      textArea.value = nameText;
-      textArea.style.position = "fixed";
-      textArea.style.left = "-9999px";
-      textArea.style.top = "0";
-      document.body.appendChild(textArea);
-      textArea.focus();
-      textArea.select();
-      document.execCommand('copy');
-      document.body.removeChild(textArea);
-    }
+    await copyTextToClipboard(nameText);
     copiedName.value = true;
     setTimeout(() => {
       copiedName.value = false;
     }, 2000);
   } catch (err) {
-    console.error('Error al copiar:', err);
+    console.error('Error al copiar el nombre:', err);
   }
 };
 
 const copyCLABE = async () => {
   try {
-    const clabeText = '014610605907667466';
-    if (navigator.clipboard && window.isSecureContext) {
-      await navigator.clipboard.writeText(clabeText);
-    } else {
-      // Fallback para navegadores antiguos o móviles en contextos no seguros
-      const textArea = document.createElement("textarea");
-      textArea.value = clabeText;
-      textArea.style.position = "fixed";
-      textArea.style.left = "-9999px";
-      textArea.style.top = "0";
-      document.body.appendChild(textArea);
-      textArea.focus();
-      textArea.select();
-      document.execCommand('copy');
-      document.body.removeChild(textArea);
-    }
-    copied.value = true;
+    await copyTextToClipboard(clabeText);
+    copiedCLABE.value = true;
     setTimeout(() => {
-      copied.value = false;
+      copiedCLABE.value = false;
     }, 2000);
   } catch (err) {
-    console.error('Error al copiar:', err);
+    console.error('Error al copiar la CLABE:', err);
   }
-};
-
-const handleQrError = () => {
-  qrLoadError.value = true;
 };
 </script>
 
 <style scoped>
-.btn {
-  @apply inline-block px-8 py-3 text-sm uppercase tracking-widest text-white rounded cursor-pointer transition-all duration-300;
+@keyframes floatSlow {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(10px, -10px) rotate(-4deg); }
 }
-
-.fade-enter-active, .fade-leave-active {
-  transition: opacity 0.3s, transform 0.3s;
+.animate-float-slow {
+  animation: floatSlow 6.5s ease-in-out infinite;
 }
-.fade-enter-from, .fade-leave-to {
-  opacity: 0;
-  transform: translate(-50%, 10px);
+.efect {
+  font-family: 'Carattere', cursive;
 }
 </style>
